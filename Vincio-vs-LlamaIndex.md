@@ -1,0 +1,41 @@
+> **Vincio vs LlamaIndex** &nbsp;·&nbsp; _Synced from [`docs/comparisons/llamaindex.md`](https://github.com/Ohswedd/vincio/blob/main/docs/comparisons/llamaindex.md). Edit the source in the repo — changes here are overwritten on the next sync._
+
+LlamaIndex is excellent at the data layer: ingestion, indexing, RAG, and
+document workflows.
+
+**Where Vincio differs**
+
+- **Retrieval is one subsystem of the context compiler**, not the product.
+  Retrieved chunks compete with memory, tool results, and instructions for
+  a scored token budget, with conflict resolution and deduplication across
+  all of them.
+- **The advanced-indexing playbook ships natively** — sentence-window,
+  parent-document/auto-merging (`AutoMergingIndex`), contextual chunk
+  prefixes, HyDE / multi-query / decomposition / step-back query
+  strategies, and GraphRAG (communities + hierarchical summaries with
+  global/local routing) — every one fused through the same weighted RRF and
+  measured by the same eval loop, alongside learned-sparse and
+  late-interaction indexes LlamaIndex delegates to plugins.
+- **Live corpora without rebuilds** — `LiveIndex` upserts, TTL expiry, and
+  embedding migrations (`VectorIndex.migrate`), with freshness surfaced in
+  evidence metadata.
+- **The full lifecycle is one consistent model**: input routing, memory with
+  decay and privacy scopes, permissioned tools, bounded agents, output
+  contracts with principled repair, evals, optimization, tracing, audit.
+- **Grounding is enforced end-to-end** — citation policies are compiled into
+  prompts, citations are validated against real evidence ids, and
+  groundedness is measured per run.
+- **Reasoning retrieval** retrieves by required fact types and reports
+  missing facts, feeding insufficient-evidence behavior.
+
+**Where LlamaIndex is a fit:** very broad loader/index integrations for
+exotic data sources. Vincio's connector hub covers the common ones (web,
+GitHub, SQL, S3, GCS, Notion, Confluence, Slack — plus custom connectors
+via `register_connector`), and for anything else `vincio.interop`
+converts LlamaIndex readers, retrievers, tools, and embeddings directly:
+`from_llamaindex_reader(reader)` → `app.add_source(documents=...)`,
+`from_llamaindex_retriever(r)`, `add_llamaindex_tool(app, t)`,
+`from_llamaindex_embedding(e)` (and `to_llamaindex_*` with
+`vincio[llamaindex]`). New vector stores — Chroma, Pinecone, LanceDB —
+join Qdrant and pgvector behind one `build_vector_index` factory. See
+[Coming from LlamaIndex to Vincio](Migrate-from-LlamaIndex).
