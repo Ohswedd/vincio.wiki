@@ -39,6 +39,7 @@
 - [Migrate from LlamaIndex](Migrate-from-LlamaIndex)
 - [Migrate from Ragas](Migrate-from-Ragas)
 - [Migrate from Mem0](Migrate-from-Mem0)
+- [Cost And Reliability](Cost-And-Reliability)
 
 **Reference**
 
@@ -50,6 +51,7 @@
 
 **Comparisons**
 
+- [Litellm](Litellm)
 - [Vincio vs CrewAI](Vincio-vs-CrewAI)
 - [Vincio vs DeepEval](Vincio-vs-DeepEval)
 - [Vincio vs DSPy](Vincio-vs-DSPy)
