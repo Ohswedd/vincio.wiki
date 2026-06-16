@@ -50,6 +50,7 @@ pip install "vincio[all]"   # every optional integration
 - **[Migrate from Ragas](Migrate-from-Ragas)**
 - **[Migrate from Mem0](Migrate-from-Mem0)**
 - **[Cost And Reliability](Cost-And-Reliability)**
+- **[Governance](Governance)**
 - **[Realtime](Realtime)**
 
 ## Reference
