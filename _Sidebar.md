@@ -39,6 +39,7 @@
 - [Migrate from LlamaIndex](Migrate-from-LlamaIndex)
 - [Migrate from Ragas](Migrate-from-Ragas)
 - [Migrate from Mem0](Migrate-from-Mem0)
+- [Agent Fabric](Agent-Fabric)
 - [Cost And Reliability](Cost-And-Reliability)
 - [Generate Documents](Generate-Documents)
 - [Governance](Governance)
