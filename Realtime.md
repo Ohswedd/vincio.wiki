@@ -1,6 +1,6 @@
 > **Voice & realtime (optional module)** &nbsp;·&nbsp; _Synced from [`docs/guides/realtime.md`](https://github.com/Ohswedd/vincio/blob/main/docs/guides/realtime.md). Edit the source in the repo — changes here are overwritten on the next sync._
 
-> **Experimental, since 1.5.** A separate, opt-in module for stateful
+> **Optional module.** A separate, opt-in module for stateful
 > bidirectional voice/realtime sessions. It is explicitly scoped as a *stateful
 > bidirectional* module — **not** core context engineering — and lives behind
 > the `vincio[realtime]` extra. The dependency-free in-process backend is the
