@@ -50,11 +50,14 @@ pip install "vincio[all]"   # every optional integration
 - **[Migrate from Ragas](Migrate-from-Ragas)**
 - **[Migrate from Mem0](Migrate-from-Mem0)**
 - **[Agent Fabric](Agent-Fabric)**
+- **[Assistant](Assistant)**
+- **[Cookbook](Cookbook)**
 - **[Cost And Reliability](Cost-And-Reliability)**
 - **[Generate Documents](Generate-Documents)**
 - **[Governance](Governance)**
 - **[Plugins](Plugins)**
 - **[Realtime](Realtime)**
+- **[Vertical Packs](Vertical-Packs)**
 
 ## Reference
 
