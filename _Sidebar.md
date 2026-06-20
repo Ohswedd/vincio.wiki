@@ -43,6 +43,7 @@
 - [Cost And Reliability](Cost-And-Reliability)
 - [Generate Documents](Generate-Documents)
 - [Governance](Governance)
+- [Plugins](Plugins)
 - [Realtime](Realtime)
 
 **Reference**
