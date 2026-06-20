@@ -56,6 +56,9 @@
 - [Configuration](Configuration)
 - [API Stability and Deprecation](API-Stability-and-Deprecation)
 - [Performance and Quality SLOs](Performance-and-Quality-SLOs)
+- [API Generated](API-Generated)
+- [Errors](Errors)
+- [Typing](Typing)
 
 **Comparisons**
 
