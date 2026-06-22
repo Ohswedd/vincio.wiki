@@ -51,6 +51,7 @@ pip install "vincio[all]"   # every optional integration
 - **[Migrate from Mem0](Migrate-from-Mem0)**
 - **[Agent Fabric](Agent-Fabric)**
 - **[Assistant](Assistant)**
+- **[Choreography](Choreography)**
 - **[Cookbook](Cookbook)**
 - **[Cost And Reliability](Cost-And-Reliability)**
 - **[Differential Privacy](Differential-Privacy)**
