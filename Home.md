@@ -56,6 +56,7 @@ pip install "vincio[all]"   # every optional integration
 - **[Differential Privacy](Differential-Privacy)**
 - **[Generate Documents](Generate-Documents)**
 - **[Governance](Governance)**
+- **[Governance Verification](Governance-Verification)**
 - **[Plugins](Plugins)**
 - **[Realtime](Realtime)**
 - **[Vertical Packs](Vertical-Packs)**

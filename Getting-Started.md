@@ -121,6 +121,7 @@ vincio eval run golden/basic.jsonl --app app.py \
 - [Guide: orchestrate multi-agent systems](Orchestrate-Agents)
 - [Concepts: observability](Observability)
 - [Guide: performance & streaming](Performance-and-Streaming)
+- [Guide: verify governance invariants](Governance-Verification)
 - [Guide: integrations (providers, vector stores, frameworks)](Integrations)
 - [Migrating from LangChain](Migrate-from-LangChain), [LlamaIndex](Migrate-from-LlamaIndex), [Ragas](Migrate-from-Ragas), or [Mem0](Migrate-from-Mem0)
 - [Reference: configuration](Configuration)
