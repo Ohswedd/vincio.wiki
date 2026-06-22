@@ -53,6 +53,7 @@ pip install "vincio[all]"   # every optional integration
 - **[Assistant](Assistant)**
 - **[Cookbook](Cookbook)**
 - **[Cost And Reliability](Cost-And-Reliability)**
+- **[Differential Privacy](Differential-Privacy)**
 - **[Generate Documents](Generate-Documents)**
 - **[Governance](Governance)**
 - **[Plugins](Plugins)**
