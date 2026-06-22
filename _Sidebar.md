@@ -48,6 +48,7 @@
 - [Generate Documents](Generate-Documents)
 - [Governance](Governance)
 - [Governance Verification](Governance-Verification)
+- [Negotiation](Negotiation)
 - [Plugins](Plugins)
 - [Realtime](Realtime)
 - [Vertical Packs](Vertical-Packs)
