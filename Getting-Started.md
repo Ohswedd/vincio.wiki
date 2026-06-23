@@ -119,6 +119,7 @@ vincio eval run golden/basic.jsonl --app app.py \
 - [Guide: run evals](Run-Evals)
 - [Guide: test LLM apps with pytest](Test-LLM-Apps)
 - [Guide: orchestrate multi-agent systems](Orchestrate-Agents)
+- [Guide: computer-use action plane](Computer-Use)
 - [Concepts: observability](Observability)
 - [Guide: performance & streaming](Performance-and-Streaming)
 - [Guide: verify governance invariants](Governance-Verification)

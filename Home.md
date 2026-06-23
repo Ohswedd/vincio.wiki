@@ -52,6 +52,7 @@ pip install "vincio[all]"   # every optional integration
 - **[Agent Fabric](Agent-Fabric)**
 - **[Assistant](Assistant)**
 - **[Choreography](Choreography)**
+- **[Computer Use](Computer-Use)**
 - **[Cookbook](Cookbook)**
 - **[Cost And Reliability](Cost-And-Reliability)**
 - **[Differential Privacy](Differential-Privacy)**
