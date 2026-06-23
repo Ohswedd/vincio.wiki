@@ -40,6 +40,7 @@
 - [Migrate from Ragas](Migrate-from-Ragas)
 - [Migrate from Mem0](Migrate-from-Mem0)
 - [Agent Fabric](Agent-Fabric)
+- [Agent Identity](Agent-Identity)
 - [Assistant](Assistant)
 - [Choreography](Choreography)
 - [Computer Use](Computer-Use)
