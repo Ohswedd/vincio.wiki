@@ -127,6 +127,6 @@ under one key; bind the identity at startup.)
 
 ## See also
 
-- The runnable example: [`examples/90_agent_identity_delegation.py`](https://github.com/Ohswedd/vincio/blob/main/examples/90_agent_identity_delegation.py)
+- The runnable example: [`examples/09_security_governance.py`](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py)
 - [SLOs](Performance-and-Quality-SLOs#agent-identity-delegation--cryptographic-accountability) — the identity-integrity and delegation-attenuation budgets
 - [Audit integrity](https://github.com/Ohswedd/vincio/blob/main/SECURITY.md) — how the identity binds to the hash-chained audit log

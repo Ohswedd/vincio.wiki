@@ -144,7 +144,7 @@ TimerService(flow).tick()                            # wake due sleep timers (re
 TimerService(flow).deliver(thread_id, "approved")    # wake an event wait
 ```
 
-See [`examples/40_orchestrator_planner_depth.py`](https://github.com/Ohswedd/vincio/blob/main/examples/40_orchestrator_planner_depth.py)
+See [`examples/04_agents_and_tools.py`](https://github.com/Ohswedd/vincio/blob/main/examples/04_agents_and_tools.py)
 and the [agents concept guide](Agents-and-Workflows#orchestrator--planner-depth).
 
 ## Choosing a shape

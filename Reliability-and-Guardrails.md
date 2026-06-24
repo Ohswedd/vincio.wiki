@@ -145,7 +145,7 @@ if not result.intact:
 
 Or from the shell: `vincio audit verify .vincio/audit/audit.jsonl` (exit 1 on a
 broken chain). See the [threat model](Threat-Model) for the full
-picture, and [`examples/21_security_governance.py`](https://github.com/Ohswedd/vincio/blob/main/examples/21_security_governance.py)
+picture, and [`examples/09_security_governance.py`](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py)
 for a runnable demo of PII/secret redaction, injection defense, access control,
 rails, and audit verification.
 
