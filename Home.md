@@ -65,6 +65,7 @@ pip install "vincio[all]"   # every optional integration
 - **[Plugins](Plugins)**
 - **[Realtime](Realtime)**
 - **[Settlement](Settlement)**
+- **[Verified Reasoning](Verified-Reasoning)**
 - **[Vertical Packs](Vertical-Packs)**
 - **[Video](Video)**
 
