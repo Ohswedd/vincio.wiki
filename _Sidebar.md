@@ -55,6 +55,7 @@
 - [Plugins](Plugins)
 - [Realtime](Realtime)
 - [Settlement](Settlement)
+- [Skill Acquisition](Skill-Acquisition)
 - [Verified Reasoning](Verified-Reasoning)
 - [Vertical Packs](Vertical-Packs)
 - [Video](Video)
