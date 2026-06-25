@@ -1,7 +1,7 @@
 > **Retrieval** &nbsp;·&nbsp; _Synced from [`docs/concepts/retrieval.md`](https://github.com/Ohswedd/vincio/blob/main/docs/concepts/retrieval.md). Edit the source in the repo — changes here are overwritten on the next sync._
 
 Retrieval in Vincio finds the **evidence required for the task**, not just
-similar text — and it stays one scored, budgeted subsystem of the context
+similar text, and it stays one scored, budgeted subsystem of the context
 compiler, not the center of gravity.
 
 ## Pipeline
@@ -16,9 +16,9 @@ query_understanding (strategies) → query_rewrite → candidate_generation
 All indexes implement one `Index` protocol (`add` / `search` / `delete`), so
 any mix fuses in a single weighted reciprocal-rank-fusion merge:
 
-- **BM25** — pure-python Okapi BM25.
-- **Dense** — vector index (local hash embeddings offline; provider or hosted
-  embeddings — `build_embedder("local"|"jina"|"voyage"|"cohere"|<provider>)` —
+- **BM25**: pure-python Okapi BM25.
+- **Dense**: vector index (local hash embeddings offline; provider or hosted
+  embeddings, `build_embedder("local"|"jina"|"voyage"|"cohere"|<provider>)`,
   with Qdrant, pgvector, Chroma, Pinecone, LanceDB, Weaviate, Milvus,
   Elasticsearch/OpenSearch, or Vespa in production, all behind one
   `build_vector_index(kind, embedder, ...)` factory). `VectorIndex.migrate()`
@@ -27,18 +27,18 @@ any mix fuses in a single weighted reciprocal-rank-fusion merge:
   contextual chunk embeddings (`voyage-context`), and unified text+image
   multimodal embeddings (`voyage-multimodal` / `cohere-multimodal`), plus
   query-vs-document `input_type` hints applied automatically on add/search.
-- **Learned sparse** — `SparseIndex` over SPLADE-style impact vectors:
+- **Learned sparse**: `SparseIndex` over SPLADE-style impact vectors:
   the offline `LocalImpactEncoder` (sublinear tf + morphological expansion)
   or any served model via `CallableSparseEncoder`.
-- **Late interaction** — `LateInteractionIndex` scores per-token MaxSim
+- **Late interaction**: `LateInteractionIndex` scores per-token MaxSim
   (ColBERT-style); `compressed=True` adds PLAID-style centroid candidate
   generation with exact rerank for scale.
-- **Graph** — `EntityGraph` walks entity co-occurrence paths
+- **Graph**: `EntityGraph` walks entity co-occurrence paths
   (Customer → Plan → RefundPolicy → Evidence).
 
 App modes: `bm25`, `dense`, `sparse`, `late_interaction`, `hybrid`
 (BM25+dense), `hybrid_full` (BM25+dense+sparse+late-interaction), `graph`,
-`hybrid_graph` — e.g. `app.add_source(..., retrieval="hybrid_full")`.
+`hybrid_graph`, e.g. `app.add_source(..., retrieval="hybrid_full")`.
 
 ## Query understanding
 
@@ -46,10 +46,10 @@ Planner strategies expand the query before fusion; each expansion is
 recorded on the plan and in traces. LLM-written with a provider,
 deterministic heuristics offline:
 
-- **HyDE** — a hypothetical answer passage used as a search probe.
-- **Multi-query** — paraphrase rewrites of the same intent.
-- **Decomposition** — self-contained subquestions for multi-hop questions.
-- **Step-back** — broader questions about the underlying concepts.
+- **HyDE**: a hypothetical answer passage used as a search probe.
+- **Multi-query**: paraphrase rewrites of the same intent.
+- **Decomposition**: self-contained subquestions for multi-hop questions.
+- **Step-back**: broader questions about the underlying concepts.
 
 ```python
 engine = RetrievalEngine(indexes, query_strategies=["hyde", "multi_query"])
@@ -59,12 +59,12 @@ engine = RetrievalEngine(indexes, query_strategies=["hyde", "multi_query"])
 
 ## Advanced indexing
 
-- **Sentence-window** (`chunking="sentence_window"`) — score the precise
+- **Sentence-window** (`chunking="sentence_window"`): score the precise
   sentence, hand the model the surrounding window.
-- **Hierarchical / parent-document** (`chunking="hierarchical"`) — small
+- **Hierarchical / parent-document** (`chunking="hierarchical"`): small
   children indexed for precision; `AutoMergingIndex` merges sibling hits
   back into their parent so the model sees one coherent unit.
-- **Contextual retrieval** (`chunking="contextual"`) — every chunk gets a
+- **Contextual retrieval** (`chunking="contextual"`): every chunk gets a
   situating prefix (title, section path, document lead);
   `contextualize_chunks(doc, chunks, provider=..., model=...)` upgrades the
   prefixes to LLM-written context.
@@ -87,13 +87,13 @@ evidence = await rag.retrieve("What are the main themes across these contracts?"
 
 `LiveIndex` wraps any index for corpora that change: `upsert()` replaces in
 place, per-entry TTLs expire stale content, `purge_expired()` reclaims it,
-and every chunk is stamped `indexed_at` — surfaced as `indexed_at` /
+and every chunk is stamped `indexed_at`, surfaced as `indexed_at` /
 `age_days` in evidence metadata for freshness-aware scoring.
 
 ## Multi-hop & reasoning retrieval
 
-- **Multi-hop** — entities from the first hits seed follow-up queries.
-- **Reasoning retrieval** — declare the facts a task needs
+- **Multi-hop**: entities from the first hits seed follow-up queries.
+- **Reasoning retrieval**: declare the facts a task needs
   (`FactSchema`), retrieve per missing fact, and get a coverage report:
 
 ```python
@@ -118,12 +118,12 @@ dependency-free text path stays the default.
 
 `heuristic` (lexical + structure priors), `recency`, `authority`,
 `llm` (batched model scoring), hosted cross-encoders (`cohere`, `jina`,
-`voyage` — httpx-only) via `build_reranker(kind, api_key=..., model=...)`, or any
+`voyage`, httpx-only) via `build_reranker(kind, api_key=..., model=...)`, or any
 custom cross-encoder via `CrossEncoderReranker(score_fn)`.
 
 ## Connectors
 
-The connector hub feeds the document engine from external systems — web,
+The connector hub feeds the document engine from external systems: web,
 GitHub, SQL, S3, GCS, Notion, Confluence, Slack, or anything custom via
 `register_connector`. See the [connectors guide](Connect-Data-Sources).
 

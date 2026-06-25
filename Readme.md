@@ -1,0 +1,231 @@
+> **Vincio documentation** &nbsp;·&nbsp; _Synced from [`docs/README.md`](https://github.com/Ohswedd/vincio/blob/main/docs/README.md). Edit the source in the repo — changes here are overwritten on the next sync._
+
+Vincio is a Python platform for context-engineered AI applications. It compiles
+prompts, memory, retrieval, tools, schemas, and policies into optimized,
+validated, observable **context packets**, then validates and evaluates every
+output. The single entry point is `from vincio import ContextApp`.
+
+This page is the map. It lists every guide, concept, and reference page in a
+reading order, from your first app through the full platform. New to Vincio?
+Read [Getting started](Getting-Started), then the [core concepts](#core-concepts)
+in order. Building something specific? Jump straight to the matching
+[task guide](#build-an-application). For the product pitch and benchmarks, see
+the [root README](https://github.com/Ohswedd/vincio/blob/main/README.md); for the source-tree map, see
+[`AGENTS.md`](https://github.com/Ohswedd/vincio/blob/main/AGENTS.md).
+
+## Contents
+
+- [Start here](#start-here)
+- [Core concepts](#core-concepts)
+- [Build an application](#build-an-application)
+- [Evaluate and improve](#evaluate-and-improve)
+- [Orchestrate and interoperate](#orchestrate-and-interoperate)
+- [The cross-organization agent economy](#the-cross-organization-agent-economy)
+- [Govern, secure, and assure](#govern-secure-and-assure)
+- [Advanced runtimes](#advanced-runtimes)
+- [Reference](#reference)
+- [Migrating from another library](#migrating-from-another-library)
+- [How Vincio compares](#how-vincio-compares)
+
+## Start here
+
+- **[Getting started](Getting-Started)**: install, scaffold a project, write
+  your first app, run it offline with the deterministic mock provider, and run a
+  first eval.
+- **[Cookbook](Cookbook)**: short, runnable, tested recipes for common
+  tasks, each one a small end-to-end example you can copy.
+
+## Core concepts
+
+The model of how Vincio works. Read these in order to understand what happens
+between your input and the model's validated output.
+
+- **[Context packets and the context compiler](Context-Packets)**:
+  the central unit. How candidate evidence is scored, deduplicated, budgeted,
+  and packed into a provider-neutral packet.
+- **[Prompt compiler](Prompt-Compiler)**: how a typed `PromptSpec`
+  becomes a cache-aware, lint-checked prompt with a stable prefix and a volatile
+  suffix.
+- **[Retrieval](Retrieval)**: BM25, dense, sparse, late-interaction,
+  and graph indexes behind one interface, hybrid fusion, query understanding,
+  reranking, and GraphRAG.
+- **[Memory](Memory)**: the layered, scoped, scored, decaying memory
+  engine, with provenance, consent, and history-preserving correction.
+- **[Agents and workflows](Agents-and-Workflows)**: bounded DAG agents, crews,
+  durable state graphs, planners, in-place plan repair, and deterministic
+  workflows.
+- **[Evaluation](Evaluation)**: datasets, metrics, judges, the runner and
+  gates, online and drift evaluation, and the rule that every metric is also a
+  guardrail and an optimizer term.
+- **[Observability](Observability)**: one trace, one cost, and one
+  hash-chained audit entry per run, with OpenTelemetry export and an offline
+  viewer.
+
+## Build an application
+
+Task-oriented guides, roughly in the order you would reach for them while
+building.
+
+- **[Build a RAG app](Build-a-RAG-App)**: a grounded document-QA app in
+  under 30 lines.
+- **[Add tools](Add-Tools)**: register functions as permissioned,
+  idempotent tools with approval gates.
+- **[Structured output](Structured-Output)**: define a Pydantic
+  contract, validate, repair structure (never facts), and route multiple
+  schemas per run.
+- **[Reliability and guardrails](Reliability-and-Guardrails)**:
+  deterministic rails before and after the model, injection defense, PII
+  redaction, and metric-backed guardrails.
+- **[Optimize prompts, context, and routing](Optimize-Context)**: turn
+  eval results into better configurations through gated optimization.
+- **[Cost, reliability, and scale](Cost-And-Reliability)**: the
+  in-process FinOps and resilience layer, half-cost batch, caching, circuit
+  breakers, and budget SLOs.
+- **[Performance and streaming](Performance-and-Streaming)**: concurrent hot paths,
+  content-addressed caches, slim packets, partial-JSON streaming, and the server
+  SSE endpoint.
+- **[Connect external data sources](Connect-Data-Sources)**: feed the document
+  engine from web, GitHub, SQL, object stores, and SaaS systems with provenance.
+- **[Generate documents and media](Generate-Documents)**: documents
+  and media flowing out, cited reports, DOCX/PDF/PPTX render, images, and speech.
+- **[Build a chat product: the Assistant](Assistant)**: a
+  conversational, session-aware layer with multi-turn state and tool approval.
+- **[Voice and realtime](Realtime)**: the optional realtime module,
+  sessions, voice activity detection, interruption, and in-session tools.
+- **[Plugins](Plugins)**: extend Vincio from a separate package through
+  the versioned entry-point contract.
+- **[Vertical packs](Vertical-Packs)**: apply a regulated domain
+  (healthcare, e-discovery, KYC, support, code review) in one line.
+- **[Integrations](Integrations)**: providers, vector stores, and
+  frameworks behind interfaces that already exist.
+
+## Evaluate and improve
+
+- **[Run evals](Run-Evals)**: build a golden dataset, run metrics, and
+  gate CI on the results.
+- **[Test LLM apps with pytest](Test-LLM-Apps)**: the pytest plugin and
+  the `assert_eval` / `assert_grounded` / `assert_metric` / `assert_safe`
+  assertions.
+- **[Agentic evaluation and continuous quality](Agentic-Evaluation)**: score
+  trajectories and tool use, run online evaluation, and watch for drift.
+- **[Close the loop](Close-the-Loop)**: one continuous improvement loop
+  from production traces to a gated, promoted configuration.
+
+## Orchestrate and interoperate
+
+Multi-agent execution and the protocols that connect agents across processes and
+vendors.
+
+- **[Orchestrate multi-agent systems](Orchestrate-Agents)**: the same
+  support-triage system built three ways, as a crew, a durable graph, and a
+  workflow.
+- **[The governed agent fabric](Agent-Fabric)**: registry, discovery,
+  and allow-list-gated delegation across a fleet of agents.
+- **[Model Context Protocol (MCP)](MCP-Client-and-Server)**: consume and serve tools,
+  resources, prompts, sampling, and elicitation over MCP.
+- **[Agent-to-Agent (A2A)](A2A-Agent-to-Agent)**: the cross-vendor agent
+  interoperability protocol, Agent Cards, and the JSON-RPC task lifecycle.
+- **[Agent Skills](Agent-Skills)**: `SKILL.md` packages with
+  progressive disclosure and bundled scripts as sandboxed tools.
+- **[Agent identity, delegation, and accountability](Agent-Identity)**:
+  DID-based identity, attenuating delegation chains, and signed, verifiable
+  artifacts.
+- **[Reasoning control](Reasoning-Control)**: one portable knob for thinking
+  and reasoning effort across providers, with honest cost accounting.
+
+## The cross-organization agent economy
+
+A layered stack for agents that transact across organizational boundaries. Read
+in order; each layer builds on the one before.
+
+- **[Negotiation and contracting](Negotiation)**: a bounded
+  offer/counter-offer that mints a typed, signed, offline-verifiable `Contract`.
+- **[Cross-org workflow choreography](Choreography)**: durable,
+  compensating sagas across organizations over A2A and the negotiated contract.
+- **[Settlement and metering](Settlement)**: metered, auditable
+  settlement of delivered work, multilateral netting, dispute arbitration, and
+  portable reputation.
+
+## Govern, secure, and assure
+
+Compliance evidence, formal guarantees, and safety, all produced from the live
+system rather than asserted.
+
+- **[Enterprise governance and compliance](Governance)**: model and
+  system cards, framework mapping, AI-BOM, lineage, residency, and EU AI Act
+  artifacts.
+- **[Formal verification of governance invariants](Governance-Verification)**:
+  bounded model checking of the invariants the runtime enforces.
+- **[Differential-privacy memory and training](Differential-Privacy)**:
+  per-subject privacy accounting and bounded per-member influence in federated
+  rounds.
+- **[Verified reasoning and certificates](Verified-Reasoning)**:
+  proof-carrying answers checked by deterministic kernels, with refuse-or-repair
+  self-correction.
+- **[Continuous assurance and certification](Assurance)**: an assurance
+  argument tree bound to the platform's own verdicts, with freshness horizons and
+  a certification report.
+- **[Threat model](Threat-Model)**: the trust boundaries, assets, and
+  mitigations for a library you run on your own infrastructure.
+
+## Advanced runtimes
+
+Capabilities that extend Vincio beyond the default server path.
+
+- **[Edge / WASM in-process runtime](Edge)**: the dependency-free
+  context-engineering core packaged for constrained and browser targets.
+- **[Computer-use action plane](Computer-Use)**: a grounded
+  perceive, gate, act, verify, undo loop over a pluggable screen backend.
+- **[Native video understanding and generation](Video)**: video as a
+  first-class evidence modality, with temporal grounding and C2PA-marked output.
+- **[Autonomous skill acquisition](Skill-Acquisition)**: an open-ended
+  curriculum that proposes, attempts, verifies, distills, and promotes new
+  skills under the no-regression gate.
+
+## Reference
+
+- **[API](API-Reference)**: the curated, grouped narrative of `ContextApp` and
+  every subsystem entry point.
+- **[Public API index](API-Generated)**: the exhaustive,
+  docstring-driven index of every name in `vincio.__all__` (generated).
+- **[CLI](CLI-Reference)**: every `vincio` command, from `init` to `serve`.
+- **[Configuration](Configuration)**: the layered configuration model and
+  every `vincio.yaml` / `VINCIO_*` setting.
+- **[Error catalog](Errors)**: every error code, its meaning, and
+  its remediation (generated).
+- **[Performance and quality SLOs](Performance-and-Quality-SLOs)**: the published Service
+  Level Objectives, each held by a CI budget at least as strict.
+- **[API stability and deprecation policy](API-Stability-and-Deprecation)**: the
+  SemVer contract, the deprecation lifecycle, and the `@experimental` marker.
+- **[Typing](Typing)**: the inline, PEP 561 type contract Vincio
+  ships for downstream type-checkers.
+- **[Frozen public surface](https://github.com/Ohswedd/vincio/blob/main/docs/reference/public-surface.txt)**: the exact set of
+  names SemVer is applied against.
+
+## Migrating from another library
+
+Concept-by-concept maps from a library you already use.
+
+- **[From LangChain / LangGraph](Migrate-from-LangChain)**
+- **[From LlamaIndex](Migrate-from-LlamaIndex)**
+- **[From Ragas](Migrate-from-Ragas)**
+- **[From Mem0](Migrate-from-Mem0)**
+
+## How Vincio compares
+
+Honest, side-by-side comparisons that name what each tool does well and where
+Vincio differs.
+
+- **Frameworks and agents**: [LangChain / LangGraph](Vincio-vs-LangChain),
+  [LlamaIndex](Vincio-vs-LlamaIndex), [DSPy](Vincio-vs-DSPy),
+  [CrewAI](Vincio-vs-CrewAI),
+  [OpenAI Agents SDK](Vincio-vs-OpenAI-Agents-SDK),
+  [Pydantic AI](Vincio-vs-Pydantic-AI)
+- **Retrieval**: [RAGatouille / ColBERT](Vincio-vs-RAGatouille)
+- **Memory**: [Mem0](Vincio-vs-Mem0)
+- **Evaluation**: [Ragas](Vincio-vs-Ragas),
+  [DeepEval](Vincio-vs-DeepEval)
+- **Guardrails**: [Guardrails AI](Vincio-vs-Guardrails-AI),
+  [NeMo Guardrails](Vincio-vs-NeMo-Guardrails)
+- **Observability**: [LangSmith / Langfuse](Vincio-vs-LangSmith-and-Langfuse)
+- **Gateways**: [LiteLLM, Bifrost, Portkey](Litellm)
