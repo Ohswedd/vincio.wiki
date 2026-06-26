@@ -25,6 +25,7 @@ pip install "vincio[all]"   # every optional integration
 - **[Agents and Workflows](Agents-and-Workflows)**
 - **[Evaluation](Evaluation)**
 - **[Observability](Observability)**
+- **[Dataset Profiling](Dataset-Profiling)**
 - **[Tabular Evidence](Tabular-Evidence)**
 
 ## Guides
