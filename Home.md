@@ -26,6 +26,7 @@ pip install "vincio[all]"   # every optional integration
 - **[Evaluation](Evaluation)**
 - **[Observability](Observability)**
 - **[Dataset Profiling](Dataset-Profiling)**
+- **[Governed Text To Query](Governed-Text-To-Query)**
 - **[Tabular Evidence](Tabular-Evidence)**
 
 ## Guides

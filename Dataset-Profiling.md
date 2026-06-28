@@ -131,7 +131,8 @@ finding.
 ## What it is not
 
 Profiling, sampling, fit-in-window, and quality rails are the representation rung
-of the data plane. Text-to-query, the data-analysis agent, charts, and cell-level
-provenance are later rungs (see the [roadmap](https://github.com/Ohswedd/vincio/blob/main/ROADMAP.md)). Nothing here
-calls a database or a network: `vincio.data` is deterministic, dependency-free,
-and offline.
+of the data plane. The analyst rung —
+[governed text-to-query and cell-level provenance](Governed-Text-To-Query) —
+ships next on top of it; the data-analysis agent and charts are later rungs (see
+the [roadmap](https://github.com/Ohswedd/vincio/blob/main/ROADMAP.md)). Nothing here calls a database or a network:
+`vincio.data` is deterministic, dependency-free, and offline.
