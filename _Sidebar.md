@@ -20,6 +20,7 @@
 - [Data Analysis Agent](Data-Analysis-Agent)
 - [Dataset Profiling](Dataset-Profiling)
 - [Governed Text To Query](Governed-Text-To-Query)
+- [Streaming And Out Of Core](Streaming-And-Out-Of-Core)
 - [Tabular Evidence](Tabular-Evidence)
 
 **Guides**
