@@ -18,6 +18,7 @@
 - [Observability](Observability)
 - [Charts And Cited Artifacts](Charts-And-Cited-Artifacts)
 - [Data Analysis Agent](Data-Analysis-Agent)
+- [Data Engagement](Data-Engagement)
 - [Dataset Profiling](Dataset-Profiling)
 - [Governed Text To Query](Governed-Text-To-Query)
 - [Semantic Layer And Governed Metrics](Semantic-Layer-And-Governed-Metrics)
