@@ -16,6 +16,7 @@
 - [Agents and Workflows](Agents-and-Workflows)
 - [Evaluation](Evaluation)
 - [Observability](Observability)
+- [Data Analysis Agent](Data-Analysis-Agent)
 - [Dataset Profiling](Dataset-Profiling)
 - [Governed Text To Query](Governed-Text-To-Query)
 - [Tabular Evidence](Tabular-Evidence)
