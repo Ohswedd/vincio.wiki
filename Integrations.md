@@ -247,3 +247,17 @@ see the [MCP guide](MCP-Client-and-Server).
 - coming from [LangChain](Migrate-from-LangChain), [LlamaIndex](Migrate-from-LlamaIndex),
   [Ragas](Migrate-from-Ragas), [Mem0](Migrate-from-Mem0)
 - [retrieval concepts](Retrieval)
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+_Recipes & extending Vincio:_
+- [Cookbook: task-shaped recipes](Cookbook)
+- [Plugins: extend Vincio from a separate package](Plugins)
+- [Vertical packs: a regulated domain in one line](Vertical-Packs)
+- [Reference: capability map](Capability-Map)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

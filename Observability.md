@@ -161,3 +161,18 @@ still served from the recording while only the affected suffix re-executes, so a
 fix is validated against the exact failing run. Recordings are content-addressed
 and verifiable (`recording.put(store)` / `Recording.from_store`,
 `recording.verify()`); `vincio trace verify-recording <file>` checks one offline.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: Cost, reliability & scale](Cost-And-Reliability)
+- [Guide: Performance & streaming](Performance-and-Streaming)
+- [Example: 07_evaluation_observability.py](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py)
+- [Concept: Evaluation & continuous quality](Evaluation)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#optimization)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

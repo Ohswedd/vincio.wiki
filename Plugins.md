@@ -94,3 +94,17 @@ When a distribution declares its targeted plugin-API major via the
 `incompatible` and skips loading it, a plugin written for a future contract
 never half-loads against an older runtime, and vice-versa. A distribution that
 doesn't declare a version is treated as compatible.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+_Recipes & extending Vincio:_
+- [Cookbook: task-shaped recipes](Cookbook)
+- [Integrations: providers, vector stores, and frameworks](Integrations)
+- [Vertical packs: a regulated domain in one line](Vertical-Packs)
+- [Reference: capability map](Capability-Map)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

@@ -154,3 +154,15 @@ rails. What both share is the tool runtime: realtime tool calls are permissioned
 sandboxed, and audited like everything else. See the
 [security threat model](Threat-Model) for how tool calls
 (including realtime ones) are governed.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Example: 10_interop_and_protocols.py](https://github.com/Ohswedd/vincio/blob/main/examples/10_interop_and_protocols.py)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#serving)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

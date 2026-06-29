@@ -117,3 +117,17 @@ under the [stability policy](API-Stability-and-Deprecation).
 - [The semantic layer and governed metrics](Semantic-Layer-And-Governed-Metrics) — the governed metric the engagement threads.
 - [Charts and cited analytical artifacts](Charts-And-Cited-Artifacts) — the data-bound figures the `cite` stage embeds.
 - [Governed text-to-query and cell-level provenance](Governed-Text-To-Query) — the cell-level lineage every finding inherits.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: Analyze data](Analyze-Data)
+- [Example: 20_data_engagement.py](https://github.com/Ohswedd/vincio/blob/main/examples/20_data_engagement.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

@@ -74,3 +74,17 @@ POSIX `setrlimit`) through the permissioned, audited tool runtime, namespaced
 `register_skill_scripts` to additionally gate them behind an RBAC scope.
 
 See [`examples/10_interop_and_protocols.py`](https://github.com/Ohswedd/vincio/blob/main/examples/10_interop_and_protocols.py).
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: add tools](Add-Tools)
+- [Example: 04_agents_and_tools.py](https://github.com/Ohswedd/vincio/blob/main/examples/04_agents_and_tools.py)
+- [Concept: Prompt compiler](Prompt-Compiler)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#runs)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

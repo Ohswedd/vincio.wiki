@@ -137,3 +137,17 @@ Text-to-query, the data-analysis agent, charts, and cell-level provenance are
 later rungs of the data plane (see the [roadmap](https://github.com/Ohswedd/vincio/blob/main/ROADMAP.md)). Nothing here
 calls a database or a network: `vincio.data` is deterministic, dependency-free,
 and offline.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: Analyze data](Analyze-Data)
+- [Example: 13_tabular_evidence.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_tabular_evidence.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

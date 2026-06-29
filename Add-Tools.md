@@ -70,3 +70,20 @@ result = await SandboxedPython(timeout_s=15).run("print(2 + 2)")
 
 Runs in an isolated subprocess (`python -I`, scrubbed environment, output
 caps, hard timeout).
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Concept: Agents & orchestration](Agents-and-Workflows)
+- [Guide: How-to: orchestrate multi-agent systems](Orchestrate-Agents)
+- [Guide: Agent Skills](Agent-Skills)
+- [Example: 04_agents_and_tools.py](https://github.com/Ohswedd/vincio/blob/main/examples/04_agents_and_tools.py)
+- [Example: 05_orchestration.py](https://github.com/Ohswedd/vincio/blob/main/examples/05_orchestration.py)
+- [Concept: Prompt compiler](Prompt-Compiler)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#runs)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

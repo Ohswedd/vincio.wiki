@@ -136,3 +136,17 @@ of the data plane. The analyst rung —
 ships next on top of it; the data-analysis agent and charts are later rungs (see
 the [roadmap](https://github.com/Ohswedd/vincio/blob/main/ROADMAP.md)). Nothing here calls a database or a network:
 `vincio.data` is deterministic, dependency-free, and offline.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: Analyze data](Analyze-Data)
+- [Example: 14_dataset_profiling.py](https://github.com/Ohswedd/vincio/blob/main/examples/14_dataset_profiling.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

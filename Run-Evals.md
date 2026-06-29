@@ -159,3 +159,19 @@ q.judge_trusted(threshold=0.6)
 - **Red-team the app**: `RedTeamSuite().run(app)`; gate `attack_success_rate` at 0.0.
 - **Assert in pytest**: `assert_grounded(result)`, `assert_eval(result, metrics={...})`;
   see the [testing guide](Test-LLM-Apps).
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Concept: Evaluation & continuous quality](Evaluation)
+- [Guide: test LLM apps with pytest](Test-LLM-Apps)
+- [Guide: agentic evaluation & continuous quality](Agentic-Evaluation)
+- [Example: 07_evaluation_observability.py](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py)
+- [Concept: Observability](Observability)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#optimization)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

@@ -129,3 +129,15 @@ guarantee is checkable offline.
 The `privacy` VincioBench family holds the composition, refusal, and auditability
 SLOs. See [`60_differential_privacy_memory_training.py`](https://github.com/Ohswedd/vincio/blob/main/examples/08_optimization_self_improvement.py)
 for a runnable, fully-offline walkthrough.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Example: 08_optimization_self_improvement.py](https://github.com/Ohswedd/vincio/blob/main/examples/08_optimization_self_improvement.py)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#governance)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

@@ -467,3 +467,19 @@ adds what a proxy structurally cannot: it refuses a capability-mismatched
 substitution, **gates** every swap on replayed golden traces with statistical
 significance, and qualifies a candidate on live shadow/canary traffic with
 automatic rollback. Offline-first, no vendor SDKs (core depends on `httpx` only).
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Concept: Observability](Observability)
+- [Guide: Performance & streaming](Performance-and-Streaming)
+- [Example: 07_evaluation_observability.py](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py)
+- [Example: 11_advanced_context.py](https://github.com/Ohswedd/vincio/blob/main/examples/11_advanced_context.py)
+- [Example: 08_optimization_self_improvement.py](https://github.com/Ohswedd/vincio/blob/main/examples/08_optimization_self_improvement.py)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#optimization)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

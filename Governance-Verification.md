@@ -170,3 +170,15 @@ control as modeled*, it is not a whole-program proof of the Python implementatio
 and it does not replace the runtime guards or the adversarial ContainmentBench
 corpus. It is the rung beside them: a property checked by construction, ahead of any
 run, with a debuggable witness when it fails.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Example: 09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#governance)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

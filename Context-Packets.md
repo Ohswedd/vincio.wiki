@@ -89,3 +89,18 @@ reference, the text lives once on the IR, and
 `packet.evidence_text(id)` / `packet.materialize()` resolve it lazily.
 `packet.iter_json()` streams the serialized packet chunk by chunk. See the
 [performance guide](Performance-and-Streaming).
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: optimize prompts, context, and routing](Optimize-Context)
+- [Guide: Performance & streaming](Performance-and-Streaming)
+- [Example: 11_advanced_context.py](https://github.com/Ohswedd/vincio/blob/main/examples/11_advanced_context.py)
+- [Concept: Retrieval (RAG)](Retrieval)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

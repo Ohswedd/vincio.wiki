@@ -54,3 +54,19 @@ These recipes compose the same primitives the rest of the docs cover in depth:
 [build a RAG app](Build-a-RAG-App), [structured output](Structured-Output),
 [reliability & guardrails](Reliability-and-Guardrails), and
 [generate documents & media](Generate-Documents).
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Concept: The ergonomic front door](Ergonomic-Surface)
+- [Guide: Performance & streaming](Performance-and-Streaming)
+- [Example: 01_quickstart.py](https://github.com/Ohswedd/vincio/blob/main/examples/01_quickstart.py)
+- [Example: 00_one_liners.py](https://github.com/Ohswedd/vincio/blob/main/examples/00_one_liners.py)
+- [Concept: Prompt compiler](Prompt-Compiler)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#runs)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

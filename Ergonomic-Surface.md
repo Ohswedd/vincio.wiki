@@ -132,3 +132,17 @@ answer = task.ask("What is the refund window?")   # all of the above now apply
 - [Structured output](Structured-Output) — the contract `extractor(...)` builds on.
 - [Run evals](Run-Evals) — the evaluation path `evaluation(...)` bundles.
 - [API stability](API-Stability-and-Deprecation) — what `@experimental` means for these symbols.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: Cookbook: task-shaped recipes](Cookbook)
+- [Example: 00_one_liners.py](https://github.com/Ohswedd/vincio/blob/main/examples/00_one_liners.py)
+- [Concept: Prompt compiler](Prompt-Compiler)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#runs)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

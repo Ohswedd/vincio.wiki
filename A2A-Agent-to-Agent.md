@@ -77,3 +77,16 @@ assert task.status.state == "completed"
 ```
 
 See [`examples/10_interop_and_protocols.py`](https://github.com/Ohswedd/vincio/blob/main/examples/10_interop_and_protocols.py).
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: Model Context Protocol (MCP)](MCP-Client-and-Server)
+- [Example: 10_interop_and_protocols.py](https://github.com/Ohswedd/vincio/blob/main/examples/10_interop_and_protocols.py)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#serving)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

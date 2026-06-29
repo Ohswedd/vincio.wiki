@@ -77,3 +77,21 @@ report = analyze_prompt_cacheability(compiled_prompt)
 for advice in report.advice:
     print(advice.code, advice.message)   # CACHE001 timestamp in prefix, ...
 ```
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Concept: Prompt compiler](Prompt-Compiler)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Guide: Performance & streaming](Performance-and-Streaming)
+- [Guide: close the loop](Close-the-Loop)
+- [Example: 01_quickstart.py](https://github.com/Ohswedd/vincio/blob/main/examples/01_quickstart.py)
+- [Example: 11_advanced_context.py](https://github.com/Ohswedd/vincio/blob/main/examples/11_advanced_context.py)
+- [Example: 08_optimization_self_improvement.py](https://github.com/Ohswedd/vincio/blob/main/examples/08_optimization_self_improvement.py)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#runs)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

@@ -112,3 +112,17 @@ the hash-chained audit log with the provenance binding.
   output modalities video sits beside.
 - The `video` VincioBench family and its SLOs (`video_temporal_grounding`,
   `video_generation_provenance_bound`, `video_first_class_evidence`).
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: Connect external data sources](Connect-Data-Sources)
+- [Example: 02_retrieval_rag.py](https://github.com/Ohswedd/vincio/blob/main/examples/02_retrieval_rag.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

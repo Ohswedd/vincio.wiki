@@ -61,3 +61,17 @@ optimization dimension; `vincio.optimize.PromptOptimizer` searches them.
 | PROMPT009 | hidden business rule only in user message |
 
 Run them with `vincio prompt lint prompts/`.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: optimize prompts, context, and routing](Optimize-Context)
+- [Example: 01_quickstart.py](https://github.com/Ohswedd/vincio/blob/main/examples/01_quickstart.py)
+- [Concept: The ergonomic front door](Ergonomic-Surface)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#runs)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

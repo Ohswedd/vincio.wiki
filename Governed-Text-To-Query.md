@@ -157,3 +157,17 @@ builds the next rung on top of this one; charts are a later rung (see the
 [roadmap](https://github.com/Ohswedd/vincio/blob/main/ROADMAP.md)). Nothing here is gated on model output: grounding, the
 read-only guard, cost bounds, and verification are enforced in code,
 deterministically and offline.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: Analyze data](Analyze-Data)
+- [Example: 15_governed_text_to_query.py](https://github.com/Ohswedd/vincio/blob/main/examples/15_governed_text_to_query.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

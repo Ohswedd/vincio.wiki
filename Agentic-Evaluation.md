@@ -334,3 +334,19 @@ and the [run evals guide](Run-Evals), and run
 [`examples/07_evaluation_observability.py`](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py) and
 [`examples/07_evaluation_observability.py`](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py)
 end to end.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Concept: Evaluation & continuous quality](Evaluation)
+- [Guide: run evals](Run-Evals)
+- [Guide: test LLM apps with pytest](Test-LLM-Apps)
+- [Example: 07_evaluation_observability.py](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py)
+- [Concept: Observability](Observability)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#optimization)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

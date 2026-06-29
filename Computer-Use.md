@@ -209,3 +209,16 @@ Two VincioBench SLOs hold the action plane (see the [SLO reference](Performance-
 
 See [`examples/04_agents_and_tools.py`](https://github.com/Ohswedd/vincio/blob/main/examples/04_agents_and_tools.py)
 for the full runnable walkthrough.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Example: 04_agents_and_tools.py](https://github.com/Ohswedd/vincio/blob/main/examples/04_agents_and_tools.py)
+- [Concept: Prompt compiler](Prompt-Compiler)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#runs)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

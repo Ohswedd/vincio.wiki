@@ -133,3 +133,16 @@ structure-only (facts are never invented), every cycle re-runs all
 validators, and the loop stops at the first valid output, `max_cycles`, or
 the cost ceiling. Cycles, cost, and outcome land on the trace and in the
 audit log.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Example: 06_structured_output.py](https://github.com/Ohswedd/vincio/blob/main/examples/06_structured_output.py)
+- [Concept: Prompt compiler](Prompt-Compiler)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#runs)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

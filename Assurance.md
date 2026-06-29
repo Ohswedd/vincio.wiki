@@ -165,3 +165,15 @@ evidence it binds is the evidence the platform already emits; the verdict it pro
 is deterministic, offline, and reproducible from the bytes. With it, the platform is
 **production-complete**: every subsystem composes into one continuously-verified safety
 argument.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Example: 09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#governance)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

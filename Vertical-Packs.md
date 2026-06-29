@@ -105,3 +105,17 @@ register_pack(Pack(
 See [`examples/10_interop_and_protocols.py`](https://github.com/Ohswedd/vincio/blob/main/examples/10_interop_and_protocols.py) for a
 runnable tour, and the [cookbook](Cookbook) for task-shaped recipes built on
 these packs.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+_Recipes & extending Vincio:_
+- [Cookbook: task-shaped recipes](Cookbook)
+- [Integrations: providers, vector stores, and frameworks](Integrations)
+- [Plugins: extend Vincio from a separate package](Plugins)
+- [Reference: capability map](Capability-Map)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

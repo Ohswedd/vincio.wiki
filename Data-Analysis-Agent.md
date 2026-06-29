@@ -153,3 +153,17 @@ is the offline `sqlite3` engine by default, and nothing is gated on model output
 grounding, the read-only guard, the budget, and verification are enforced in code,
 deterministically and offline. Charts and cited analytical artifacts are a later
 rung (see the [roadmap](https://github.com/Ohswedd/vincio/blob/main/ROADMAP.md)).
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: Analyze data](Analyze-Data)
+- [Example: 16_data_analysis_agent.py](https://github.com/Ohswedd/vincio/blob/main/examples/16_data_analysis_agent.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

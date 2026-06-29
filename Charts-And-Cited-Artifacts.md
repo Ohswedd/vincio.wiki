@@ -126,3 +126,18 @@ re-derives from its source and a tampered source is caught), **figure-cited** (i
 cites the exact source cells, aggregates included), and **content-bound** (the C2PA
 credential binds the bytes and an edited byte stream is caught). See the
 [SLO reference](Performance-and-Quality-SLOs).
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: Analyze data](Analyze-Data)
+- [Guide: Generate documents & media (`vincio.generation`)](Generate-Documents)
+- [Example: 17_charts_cited_artifacts.py](https://github.com/Ohswedd/vincio/blob/main/examples/17_charts_cited_artifacts.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

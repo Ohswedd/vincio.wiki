@@ -98,3 +98,18 @@ case = convo.to_eval_case(id="sim_billing")   # score with the conversational me
 See [`examples/01_quickstart.py`](https://github.com/Ohswedd/vincio/blob/main/examples/01_quickstart.py) for a runnable
 end-to-end version, and [agentic evaluation](Agentic-Evaluation) for the multi-turn
 metrics.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Concept: Memory](Memory)
+- [Guide: close the loop](Close-the-Loop)
+- [Example: 03_memory.py](https://github.com/Ohswedd/vincio/blob/main/examples/03_memory.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

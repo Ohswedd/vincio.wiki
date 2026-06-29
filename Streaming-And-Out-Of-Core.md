@@ -156,3 +156,18 @@ memory head-to-head with loading every row first.
 - [Tabular evidence and the compact encoder](Tabular-Evidence) — the encoding the stream renders.
 - [Dataset profiling, sampling, and quality rails](Dataset-Profiling) — the bounded-pass profile and sample a stream reuses.
 - [Context packets](Context-Packets) — the compiler the pre-filter bounds.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: Analyze data](Analyze-Data)
+- [Guide: Performance & streaming](Performance-and-Streaming)
+- [Example: 18_streaming_out_of_core.py](https://github.com/Ohswedd/vincio/blob/main/examples/18_streaming_out_of_core.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

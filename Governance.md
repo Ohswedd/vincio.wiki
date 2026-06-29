@@ -282,3 +282,15 @@ same hash-chained path as every other decision. See the
 [threat model](Threat-Model) for the trust boundaries these
 controls operate within, and the runnable
 [`30_governance_compliance.py`](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py) example.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Example: 09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#governance)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

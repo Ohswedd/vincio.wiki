@@ -95,3 +95,19 @@ app.add_source("support", connector=connect("tickets", queue="billing"))
 
 Pair connectors with a `LiveIndex` (upserts + TTL) to refresh changing
 corpora without rebuilds, see [retrieval concepts](Retrieval#live-indexes).
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Concept: Retrieval (RAG)](Retrieval)
+- [Guide: build a RAG app](Build-a-RAG-App)
+- [Guide: Native video understanding & generation](Video)
+- [Example: 02_retrieval_rag.py](https://github.com/Ohswedd/vincio/blob/main/examples/02_retrieval_rag.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

@@ -111,21 +111,16 @@ vincio eval run golden/basic.jsonl --app app.py \
 
 ## Next steps
 
-The [documentation index](Readme) maps every guide, concept, and reference
-page in a reading order. Common next steps:
+Follow the **[learning path](Learning-Path)** — a staged route from this first
+app through the core model, building a real application, evaluation, orchestration,
+governance, and the cross-organization economy. It is the spine; each stage links
+the concepts, guides, and examples in the order you need them.
 
-- [Concepts: context packets](Context-Packets)
-- [Guide: build a RAG app](Build-a-RAG-App)
-- [Guide: add tools](Add-Tools)
-- [Guide: structured output](Structured-Output)
-- [Guide: reliability & guardrails](Reliability-and-Guardrails)
-- [Guide: run evals](Run-Evals)
-- [Guide: test LLM apps with pytest](Test-LLM-Apps)
-- [Guide: orchestrate multi-agent systems](Orchestrate-Agents)
-- [Guide: computer-use action plane](Computer-Use)
-- [Concepts: observability](Observability)
-- [Guide: performance & streaming](Performance-and-Streaming)
-- [Guide: verify governance invariants](Governance-Verification)
-- [Guide: integrations (providers, vector stores, frameworks)](Integrations)
-- [Migrating from LangChain](Migrate-from-LangChain), [LlamaIndex](Migrate-from-LlamaIndex), [Ragas](Migrate-from-Ragas), or [Mem0](Migrate-from-Mem0)
-- [Reference: configuration](Configuration)
+For the exhaustive map see the [documentation index](Readme); for every
+`app.*` verb and the page that documents it, the
+[capability map](Capability-Map). Jumping straight in:
+
+- [Concepts: context packets](Context-Packets) and [build a RAG app](Build-a-RAG-App).
+- [Add tools](Add-Tools), [structured output](Structured-Output), and [reliability & guardrails](Reliability-and-Guardrails).
+- [Run evals](Run-Evals) and [test LLM apps with pytest](Test-LLM-Apps).
+- [Reference: configuration](Configuration).

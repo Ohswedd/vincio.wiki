@@ -80,3 +80,18 @@ and cross-tenant access raises `TenantIsolationError`.
 3. The prompt carries the citation policy in the stable prefix.
 4. The output validator rejects citations that don't match real evidence ids.
 5. The `groundedness` evaluator measures supported-claim ratio per run.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Concept: Retrieval (RAG)](Retrieval)
+- [Guide: Connect external data sources](Connect-Data-Sources)
+- [Example: 02_retrieval_rag.py](https://github.com/Ohswedd/vincio/blob/main/examples/02_retrieval_rag.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

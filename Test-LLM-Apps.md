@@ -153,3 +153,19 @@ session's traces into the same multi-turn golden shape.
   thresholds over exact-output comparisons; use snapshots for structure.
 - **One bar per metric**: thresholds are explicit at the call site, so a
   failing test names the exact contract that broke.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Concept: Evaluation & continuous quality](Evaluation)
+- [Guide: run evals](Run-Evals)
+- [Guide: agentic evaluation & continuous quality](Agentic-Evaluation)
+- [Example: 07_evaluation_observability.py](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py)
+- [Concept: Observability](Observability)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#optimization)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

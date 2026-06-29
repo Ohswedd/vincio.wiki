@@ -158,3 +158,19 @@ and the [agents concept guide](Agents-and-Workflows#orchestrator--planner-depth)
 | `SubgraphScheduler` | many independent sub-graphs under one budget + deadline |
 | `app.workflow` | fixed business steps with retries/compensation |
 | `compose` | gluing any of the above into one observable pipeline |
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Concept: Agents & orchestration](Agents-and-Workflows)
+- [Guide: add tools](Add-Tools)
+- [Example: 04_agents_and_tools.py](https://github.com/Ohswedd/vincio/blob/main/examples/04_agents_and_tools.py)
+- [Example: 05_orchestration.py](https://github.com/Ohswedd/vincio/blob/main/examples/05_orchestration.py)
+- [Concept: Prompt compiler](Prompt-Compiler)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#runs)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

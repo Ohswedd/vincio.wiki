@@ -368,3 +368,26 @@ python benchmarks/profile_stages.py --cprofile vincio.prof  # flamegraph input
 
 The per-stage profiler reads the same trace spans the runtime always emits,
 so production traces give you the identical breakdown.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Concept: Streaming & out-of-core](Streaming-And-Out-Of-Core)
+- [Concept: Observability](Observability)
+- [Guide: Cookbook: task-shaped recipes](Cookbook)
+- [Guide: optimize prompts, context, and routing](Optimize-Context)
+- [Guide: Analyze data](Analyze-Data)
+- [Guide: Cost, reliability & scale](Cost-And-Reliability)
+- [Example: 01_quickstart.py](https://github.com/Ohswedd/vincio/blob/main/examples/01_quickstart.py)
+- [Example: 11_advanced_context.py](https://github.com/Ohswedd/vincio/blob/main/examples/11_advanced_context.py)
+- [Example: 18_streaming_out_of_core.py](https://github.com/Ohswedd/vincio/blob/main/examples/18_streaming_out_of_core.py)
+- [Example: 07_evaluation_observability.py](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py)
+- [Concept: Prompt compiler](Prompt-Compiler)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#runs)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

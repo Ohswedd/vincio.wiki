@@ -158,3 +158,19 @@ The classification is **advisory**, the operator makes the final call. ISO/IEC
 `conformity_doc` audit event.
 
 See `examples/09_security_governance.py` for an end-to-end, offline run.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Concept: Charts & cited artifacts](Charts-And-Cited-Artifacts)
+- [Guide: Analyze data](Analyze-Data)
+- [Example: 09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py)
+- [Example: 17_charts_cited_artifacts.py](https://github.com/Ohswedd/vincio/blob/main/examples/17_charts_cited_artifacts.py)
+- [Concept: Prompt compiler](Prompt-Compiler)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#runs)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

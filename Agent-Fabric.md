@@ -107,3 +107,15 @@ duality the MCP and A2A clients already use.
 
 See the [API reference](API-Reference) (`vincio.registry`) and the runnable
 [`37_benchmarks_and_agent_fabric.py`](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py) example.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Example: 10_interop_and_protocols.py](https://github.com/Ohswedd/vincio/blob/main/examples/10_interop_and_protocols.py)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#serving)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

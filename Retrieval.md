@@ -134,3 +134,18 @@ Retrieval metrics ship in `vincio.evals.metrics`: `recall_at_k`,
 The VincioBench `rag` family compares every retrieval mode (BM25, dense,
 sparse, late interaction, PLAID, hybrid, hybrid_full, query understanding,
 GraphRAG) on recall@3/MRR, gated in CI by `benchmarks/budgets.json`.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: build a RAG app](Build-a-RAG-App)
+- [Guide: Connect external data sources](Connect-Data-Sources)
+- [Example: 02_retrieval_rag.py](https://github.com/Ohswedd/vincio/blob/main/examples/02_retrieval_rag.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

@@ -155,3 +155,17 @@ hits = app.recall("contact preference", user_id="u1")
   [evals](Evaluation), [observability](Observability),
   [agents](Agents-and-Workflows)
 - [Vincio vs LangChain / LangGraph](Vincio-vs-LangChain)
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+_Migrating from another library:_
+- [Coming from LlamaIndex to Vincio](Migrate-from-LlamaIndex)
+- [Coming from Mem0 to Vincio](Migrate-from-Mem0)
+- [Coming from Ragas to Vincio](Migrate-from-Ragas)
+- [Reference: capability map](Capability-Map)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

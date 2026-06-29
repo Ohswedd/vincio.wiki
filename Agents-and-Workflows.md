@@ -329,3 +329,19 @@ rollouts before acting so a wrong move costs a simulated step, not a live one.
   `make_vault_environment` trap world it opens the vault a reactive planner is
   trapped short of. See
   [`examples/11_advanced_context.py`](https://github.com/Ohswedd/vincio/blob/main/examples/11_advanced_context.py).
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: How-to: orchestrate multi-agent systems](Orchestrate-Agents)
+- [Guide: add tools](Add-Tools)
+- [Example: 04_agents_and_tools.py](https://github.com/Ohswedd/vincio/blob/main/examples/04_agents_and_tools.py)
+- [Example: 05_orchestration.py](https://github.com/Ohswedd/vincio/blob/main/examples/05_orchestration.py)
+- [Concept: Prompt compiler](Prompt-Compiler)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#runs)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

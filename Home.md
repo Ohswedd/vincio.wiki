@@ -60,6 +60,7 @@ pip install "vincio[all]"   # every optional integration
 - **[Migrate from Mem0](Migrate-from-Mem0)**
 - **[Agent Fabric](Agent-Fabric)**
 - **[Agent Identity](Agent-Identity)**
+- **[Analyze Data](Analyze-Data)**
 - **[Assistant](Assistant)**
 - **[Assurance](Assurance)**
 - **[Choreography](Choreography)**
@@ -88,6 +89,7 @@ pip install "vincio[all]"   # every optional integration
 - **[API Stability and Deprecation](API-Stability-and-Deprecation)**
 - **[Performance and Quality SLOs](Performance-and-Quality-SLOs)**
 - **[API Generated](API-Generated)**
+- **[Capability Map](Capability-Map)**
 - **[Errors](Errors)**
 - **[Typing](Typing)**
 

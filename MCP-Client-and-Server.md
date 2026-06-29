@@ -237,3 +237,16 @@ assert await client.call_tool("add", {"a": 2, "b": 3}) == "5"
 See [`examples/10_interop_and_protocols.py`](https://github.com/Ohswedd/vincio/blob/main/examples/10_interop_and_protocols.py),
 [`examples/10_interop_and_protocols.py`](https://github.com/Ohswedd/vincio/blob/main/examples/10_interop_and_protocols.py),
 and the [threat model](Threat-Model) for the MCP trust boundary.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: Agent-to-Agent (A2A)](A2A-Agent-to-Agent)
+- [Example: 10_interop_and_protocols.py](https://github.com/Ohswedd/vincio/blob/main/examples/10_interop_and_protocols.py)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#serving)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

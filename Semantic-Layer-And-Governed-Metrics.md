@@ -164,3 +164,17 @@ identical to the governed query it reuses.
 - [Governed text-to-query and cell-level provenance](Governed-Text-To-Query) — the query plane a metric compiles to and the cell-level lineage it inherits.
 - [Tabular evidence and the compact encoder](Tabular-Evidence) — the typed, columnar `Dataset` a layer is defined over.
 - [The data-analysis agent](Data-Analysis-Agent) — the multi-step EDA that explores the same governed query plane.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: Analyze data](Analyze-Data)
+- [Example: 19_semantic_layer_governed_metrics.py](https://github.com/Ohswedd/vincio/blob/main/examples/19_semantic_layer_governed_metrics.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

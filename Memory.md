@@ -111,3 +111,18 @@ memories with provenance that must earn their way into future packets.
 contradiction rate, staleness, and personalization lift against labeled
 cases; VincioBench runs it as the `memory` family and
 `benchmarks/budgets.json` gates the results in CI.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: Build a chat product: the Assistant](Assistant)
+- [Guide: close the loop](Close-the-Loop)
+- [Example: 03_memory.py](https://github.com/Ohswedd/vincio/blob/main/examples/03_memory.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

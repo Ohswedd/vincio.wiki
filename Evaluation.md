@@ -313,3 +313,19 @@ def test_refund_answer():
 def test_packet_shape(vincio_snapshot):      # plugin fixture
     vincio_snapshot.match_packet(compiled)   # refresh: pytest --vincio-update-snapshots
 ```
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Guide: run evals](Run-Evals)
+- [Guide: test LLM apps with pytest](Test-LLM-Apps)
+- [Guide: agentic evaluation & continuous quality](Agentic-Evaluation)
+- [Example: 07_evaluation_observability.py](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py)
+- [Concept: Observability](Observability)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#optimization)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

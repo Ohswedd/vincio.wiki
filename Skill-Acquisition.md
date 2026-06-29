@@ -127,3 +127,15 @@ deterministic reference environments:
 It is **a library capability inside your process**, never a hosted training service,
 a managed curriculum, or a network dependency. See `examples/08_optimization_self_improvement.py`
 for a runnable end-to-end walk-through.
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Example: 08_optimization_self_improvement.py](https://github.com/Ohswedd/vincio/blob/main/examples/08_optimization_self_improvement.py)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#training)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->

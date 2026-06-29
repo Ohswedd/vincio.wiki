@@ -541,3 +541,20 @@ directly when you want to wire one organ on its own. The `loop` family's
 `self_improvement` checks gate the streaming cycle, meta-optimization, and the
 canary-gated deploy. See
 [`38_self_improvement_and_erasure.py`](https://github.com/Ohswedd/vincio/blob/main/examples/08_optimization_self_improvement.py).
+
+<!-- BEGIN GENERATED: related (vincio._docmap) -->
+
+## Related
+
+- [Concept: Memory](Memory)
+- [Guide: Build a chat product: the Assistant](Assistant)
+- [Guide: optimize prompts, context, and routing](Optimize-Context)
+- [Example: 03_memory.py](https://github.com/Ohswedd/vincio/blob/main/examples/03_memory.py)
+- [Example: 08_optimization_self_improvement.py](https://github.com/Ohswedd/vincio/blob/main/examples/08_optimization_self_improvement.py)
+- [Concept: Context packets & long-horizon governance](Context-Packets)
+- [Reference: capability map](Capability-Map)
+- [Reference: API](API-Reference#knowledge)
+- [Documentation index](Readme)
+- [Learning path](Learning-Path)
+
+<!-- END GENERATED: related -->
