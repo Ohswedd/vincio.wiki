@@ -29,6 +29,7 @@ pip install "vincio[all]"   # every optional integration
 - **[Data Analysis Agent](Data-Analysis-Agent)**
 - **[Dataset Profiling](Dataset-Profiling)**
 - **[Governed Text To Query](Governed-Text-To-Query)**
+- **[Semantic Layer And Governed Metrics](Semantic-Layer-And-Governed-Metrics)**
 - **[Streaming And Out Of Core](Streaming-And-Out-Of-Core)**
 - **[Tabular Evidence](Tabular-Evidence)**
 
