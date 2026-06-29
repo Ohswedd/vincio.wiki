@@ -16,6 +16,7 @@
 - [Agents and Workflows](Agents-and-Workflows)
 - [Evaluation](Evaluation)
 - [Observability](Observability)
+- [Charts And Cited Artifacts](Charts-And-Cited-Artifacts)
 - [Data Analysis Agent](Data-Analysis-Agent)
 - [Dataset Profiling](Dataset-Profiling)
 - [Governed Text To Query](Governed-Text-To-Query)
