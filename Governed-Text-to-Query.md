@@ -163,11 +163,11 @@ deterministically and offline.
 ## Related
 
 - [Guide: Analyze data](Analyze-Data)
-- [Example: 15_governed_text_to_query.py](https://github.com/Ohswedd/vincio/blob/main/examples/15_governed_text_to_query.py)
+- [Example: 13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py)
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

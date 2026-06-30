@@ -374,20 +374,20 @@ so production traces give you the identical breakdown.
 ## Related
 
 - [Concept: Context packets & long-horizon governance](Context-Packets)
-- [Concept: Streaming & out-of-core](Streaming-And-Out-Of-Core)
+- [Concept: Streaming & out-of-core](Streaming-and-Out-of-Core)
 - [Concept: Observability](Observability)
 - [Guide: Cookbook: task-shaped recipes](Cookbook)
 - [Guide: optimize prompts, context, and routing](Optimize-Context)
 - [Guide: Analyze data](Analyze-Data)
-- [Guide: Cost, reliability & scale](Cost-And-Reliability)
+- [Guide: Cost, reliability & scale](Cost-and-Reliability)
 - [Example: 01_quickstart.py](https://github.com/Ohswedd/vincio/blob/main/examples/01_quickstart.py)
 - [Example: 11_advanced_context.py](https://github.com/Ohswedd/vincio/blob/main/examples/11_advanced_context.py)
-- [Example: 18_streaming_out_of_core.py](https://github.com/Ohswedd/vincio/blob/main/examples/18_streaming_out_of_core.py)
+- [Example: 13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py)
 - [Example: 07_evaluation_observability.py](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py)
 - [Concept: Prompt compiler](Prompt-Compiler)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#runs)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

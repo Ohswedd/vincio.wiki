@@ -115,7 +115,7 @@ See the [API reference](API-Reference) (`vincio.registry`) and the runnable
 - [Example: 10_interop_and_protocols.py](https://github.com/Ohswedd/vincio/blob/main/examples/10_interop_and_protocols.py)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#serving)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

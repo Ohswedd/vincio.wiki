@@ -166,10 +166,10 @@ allow-list **and** have a participant binding (so they are reachable), the bindi
 prefers the one whose reputation and prior settlement record best fit the step's
 contract:
 
-- **Reputation**: a candidate's [`ReputationLedger`](Negotiation)
+- **Reputation**: a candidate's [`ReputationLedger`](Agent-Negotiation-and-Contracting)
   standing (its no-regression / contract-fulfilment track record) weights its
   score, so a repeatedly-regressing vendor is discounted without being singled out.
-- **Settlement fit**: its [`SettlementBook`](Settlement) history weights the
+- **Settlement fit**: its [`SettlementBook`](Settlement-and-Metering) history weights the
   rest: the share of prior settlements it honoured, and how well its delivered
   cost sat under the step contract's agreed price.
 
@@ -270,7 +270,7 @@ is something you run.
 - [Example: 12_cross_org_economy.py](https://github.com/Ohswedd/vincio/blob/main/examples/12_cross_org_economy.py)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#governance)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

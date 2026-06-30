@@ -160,7 +160,7 @@ The runnable example is
 - [Example: 11_advanced_context.py](https://github.com/Ohswedd/vincio/blob/main/examples/11_advanced_context.py)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#serving)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

@@ -104,7 +104,7 @@ _Recipes & extending Vincio:_
 - [Integrations: providers, vector stores, and frameworks](Integrations)
 - [Vertical packs: a regulated domain in one line](Vertical-Packs)
 - [Reference: capability map](Capability-Map)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

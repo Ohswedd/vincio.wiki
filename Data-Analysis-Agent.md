@@ -8,7 +8,7 @@ behind each statement. The data-analysis agent runs exactly that loop, composed
 from the data plane's existing organs so every finding is grounded and cited *by
 construction*. It is the analyst-agent rung of the data plane, built on the typed,
 columnar [`Dataset`](Tabular-Evidence), the [profiling and sampling](Dataset-Profiling)
-rung, and the [governed text-to-query](Governed-Text-To-Query) rung beneath it.
+rung, and the [governed text-to-query](Governed-Text-to-Query) rung beneath it.
 
 Everything here is deterministic, dependency-free, and offline — the default
 engine is the Python standard library's `sqlite3`, a real SQL engine, and the
@@ -159,11 +159,11 @@ rung (see the [roadmap](https://github.com/Ohswedd/vincio/blob/main/ROADMAP.md))
 ## Related
 
 - [Guide: Analyze data](Analyze-Data)
-- [Example: 16_data_analysis_agent.py](https://github.com/Ohswedd/vincio/blob/main/examples/16_data_analysis_agent.py)
+- [Example: 13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py)
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

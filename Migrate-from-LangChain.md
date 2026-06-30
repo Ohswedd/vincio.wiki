@@ -165,7 +165,7 @@ _Migrating from another library:_
 - [Coming from Mem0 to Vincio](Migrate-from-Mem0)
 - [Coming from Ragas to Vincio](Migrate-from-Ragas)
 - [Reference: capability map](Capability-Map)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

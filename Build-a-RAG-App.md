@@ -91,7 +91,7 @@ and cross-tenant access raises `TenantIsolationError`.
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

@@ -53,5 +53,5 @@ This is a one-way ratchet: modules move onto the ladder, never off it.
 - Optional dependencies are imported lazily inside the functions that need them,
   so importing `vincio` never requires an extra to be installed and type-checks
   without it.
-- Error `.code` values and the [error catalog](Errors) are part of the typed,
+- Error `.code` values and the [error catalog](Error-Reference) are part of the typed,
   stable contract; message strings are not.

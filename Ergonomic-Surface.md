@@ -128,7 +128,7 @@ answer = task.ask("What is the refund window?")   # all of the above now apply
 
 - [`examples/00_one_liners.py`](https://github.com/Ohswedd/vincio/blob/main/examples/00_one_liners.py) — every one-liner, runnable and offline, before the quickstart.
 - [Build a RAG app](Build-a-RAG-App) — the verbose RAG path `rag(...)` composes.
-- [The Assistant](Assistant) — what `chat(...)` re-presents.
+- [The Assistant](Build-an-Assistant) — what `chat(...)` re-presents.
 - [Structured output](Structured-Output) — the contract `extractor(...)` builds on.
 - [Run evals](Run-Evals) — the evaluation path `evaluation(...)` bundles.
 - [API stability](API-Stability-and-Deprecation) — what `@experimental` means for these symbols.
@@ -142,7 +142,7 @@ answer = task.ask("What is the refund window?")   # all of the above now apply
 - [Concept: Prompt compiler](Prompt-Compiler)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#runs)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

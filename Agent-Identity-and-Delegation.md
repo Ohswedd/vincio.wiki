@@ -87,7 +87,7 @@ key it carries a compact `KeyAuthorization` proving that key descends from the
 issuer's genesis key, so it stays offline-verifiable.
 
 `chain.require_permits(capability, budget_usd=..., audience=...)` raises an
-[`IdentityError`](Errors#identity_verification_failed) when the chain
+[`IdentityError`](Error-Reference#identity_verification_failed) when the chain
 does not authorize an action, drop it in front of a tool call, a contract signature,
 or a saga handoff so the action carries provenance of authority.
 
@@ -138,7 +138,7 @@ under one key; bind the identity at startup.)
 - [Example: 09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#governance)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

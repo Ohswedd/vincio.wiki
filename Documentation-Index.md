@@ -53,7 +53,7 @@ between your input and the model's validated output.
   `profile_dataset` for a fixed-size column profile, reservoir/stratified
   sampling, `fit_to_window` to fit a table far larger than the window under a
   fixed token budget, and `DataQualityRails` for deterministic screening.
-- **[Governed text-to-query and cell-level provenance](Governed-Text-To-Query)**:
+- **[Governed text-to-query and cell-level provenance](Governed-Text-to-Query)**:
   `app.query_data` grounds a question to a read-only-verified, cost-bounded query
   executed by the standard-library SQL engine where the data lives, and a
   `QueryResult` that cites the exact source cells and `verify()`s offline.
@@ -61,23 +61,23 @@ between your input and the model's validated output.
   `app.analyze_data` plans, queries, inspects, and refines over a dataset through
   the governed query plane, producing a cited analytical narrative whose every
   finding points at the exact source cells and that `verify(catalog)`s offline.
-- **[Charts and cited analytical artifacts](Charts-And-Cited-Artifacts)**:
+- **[Charts and cited analytical artifacts](Charts-and-Cited-Artifacts)**:
   `generate_chart` turns a cited query result into a spec-driven chart that is
   content-bound (a C2PA credential bound to its bytes) and data-bound (a
   back-reference to the exact source cells), and the cited-report builder extends
   to figures so a deliverable is per-claim entailed and per-figure data-bound.
-- **[Streaming and out-of-core bulk processing](Streaming-And-Out-Of-Core)**:
+- **[Streaming and out-of-core bulk processing](Streaming-and-Out-of-Core)**:
   a lazy, re-iterable `RowStream` over a source larger than memory, a
   bounded-memory `stream_aggregate` group-by, a streaming compact encoder,
   the context compiler's streaming candidate pre-filter, and `app.map_stream`
   to run a transform over a stream at scale on the `BatchRunner`.
-- **[The semantic layer and governed metrics](Semantic-Layer-And-Governed-Metrics)**:
+- **[The semantic layer and governed metrics](Semantic-Layer-and-Governed-Metrics)**:
   a `SemanticLayer` of measures, dimensions, and derived columns defined once so a
   question maps to a governed metric (`app.query_metric`) compiled one way
   everywhere through the read-only query plane, `MetricResult.verify` proving the
   number is the governed one, and column-level `app.metric_lineage` reaching the
   lineage and right-to-erasure machinery.
-- **[Real-time and streaming analytics](Realtime-Streaming-Analytics)**:
+- **[Real-time and streaming analytics](Real-Time-Streaming-Analytics)**:
   the profiling, query, governed-metric, and quality primitives re-expressed over
   an unbounded event stream with `StreamWindow` (tumbling / sliding / session),
   each closed window emitting a result that cites the exact source events
@@ -124,7 +124,7 @@ building.
   redaction, and metric-backed guardrails.
 - **[Optimize prompts, context, and routing](Optimize-Context)**: turn
   eval results into better configurations through gated optimization.
-- **[Cost, reliability, and scale](Cost-And-Reliability)**: the
+- **[Cost, reliability, and scale](Cost-and-Reliability)**: the
   in-process FinOps and resilience layer, half-cost batch, caching, circuit
   breakers, and budget SLOs.
 - **[Performance and streaming](Performance-and-Streaming)**: concurrent hot paths,
@@ -132,11 +132,11 @@ building.
   SSE endpoint.
 - **[Connect external data sources](Connect-Data-Sources)**: feed the document
   engine from web, GitHub, SQL, object stores, and SaaS systems with provenance.
-- **[Generate documents and media](Generate-Documents)**: documents
+- **[Generate documents and media](Generate-Documents-and-Media)**: documents
   and media flowing out, cited reports, DOCX/PDF/PPTX render, images, and speech.
-- **[Build a chat product: the Assistant](Assistant)**: a
+- **[Build a chat product: the Assistant](Build-an-Assistant)**: a
   conversational, session-aware layer with multi-turn state and tool approval.
-- **[Voice and realtime](Realtime)**: the optional realtime module,
+- **[Voice and realtime](Realtime-Voice-and-Streaming)**: the optional realtime module,
   sessions, voice activity detection, interruption, and in-session tools.
 - **[Plugins](Plugins)**: extend Vincio from a separate package through
   the versioned entry-point contract.
@@ -173,7 +173,7 @@ vendors.
   interoperability protocol, Agent Cards, and the JSON-RPC task lifecycle.
 - **[Agent Skills](Agent-Skills)**: `SKILL.md` packages with
   progressive disclosure and bundled scripts as sandboxed tools.
-- **[Agent identity, delegation, and accountability](Agent-Identity)**:
+- **[Agent identity, delegation, and accountability](Agent-Identity-and-Delegation)**:
   DID-based identity, attenuating delegation chains, and signed, verifiable
   artifacts.
 - **[Reasoning control](Reasoning-Control)**: one portable knob for thinking
@@ -184,11 +184,11 @@ vendors.
 A layered stack for agents that transact across organizational boundaries. Read
 in order; each layer builds on the one before.
 
-- **[Negotiation and contracting](Negotiation)**: a bounded
+- **[Negotiation and contracting](Agent-Negotiation-and-Contracting)**: a bounded
   offer/counter-offer that mints a typed, signed, offline-verifiable `Contract`.
-- **[Cross-org workflow choreography](Choreography)**: durable,
+- **[Cross-org workflow choreography](Cross-Org-Choreography)**: durable,
   compensating sagas across organizations over A2A and the negotiated contract.
-- **[Settlement and metering](Settlement)**: metered, auditable
+- **[Settlement and metering](Settlement-and-Metering)**: metered, auditable
   settlement of delivered work, multilateral netting, dispute arbitration, and
   portable reputation.
 
@@ -208,7 +208,7 @@ system rather than asserted.
 - **[Verified reasoning and certificates](Verified-Reasoning)**:
   proof-carrying answers checked by deterministic kernels, with refuse-or-repair
   self-correction.
-- **[Continuous assurance and certification](Assurance)**: an assurance
+- **[Continuous assurance and certification](Assurance-and-Certification)**: an assurance
   argument tree bound to the platform's own verdicts, with freshness horizons and
   a certification report.
 - **[Threat model](Threat-Model)**: the trust boundaries, assets, and
@@ -218,11 +218,11 @@ system rather than asserted.
 
 Capabilities that extend Vincio beyond the default server path.
 
-- **[Edge / WASM in-process runtime](Edge)**: the dependency-free
+- **[Edge / WASM in-process runtime](Edge-and-WASM-Runtime)**: the dependency-free
   context-engineering core packaged for constrained and browser targets.
 - **[Computer-use action plane](Computer-Use)**: a grounded
   perceive, gate, act, verify, undo loop over a pluggable screen backend.
-- **[Native video understanding and generation](Video)**: video as a
+- **[Native video understanding and generation](Video-Understanding-and-Generation)**: video as a
   first-class evidence modality, with temporal grounding and C2PA-marked output.
 - **[Autonomous skill acquisition](Skill-Acquisition)**: an open-ended
   curriculum that proposes, attempts, verifies, distills, and promotes new
@@ -235,12 +235,12 @@ Capabilities that extend Vincio beyond the default server path.
 - **[Capability map](Capability-Map)**: every public `app.*` verb
   bound to the concept, guide, example, and reference that document it, grouped
   by the six capability facades (generated).
-- **[Public API index](API-Generated)**: the exhaustive,
+- **[Public API index](API-Reference-Generated)**: the exhaustive,
   docstring-driven index of every name in `vincio.__all__` (generated).
 - **[CLI](CLI-Reference)**: every `vincio` command, from `init` to `serve`.
 - **[Configuration](Configuration)**: the layered configuration model and
   every `vincio.yaml` / `VINCIO_*` setting.
-- **[Error catalog](Errors)**: every error code, its meaning, and
+- **[Error catalog](Error-Reference)**: every error code, its meaning, and
   its remediation (generated).
 - **[Performance and quality SLOs](Performance-and-Quality-SLOs)**: the published Service
   Level Objectives, each held by a CI budget at least as strict.
@@ -277,4 +277,4 @@ Vincio differs.
 - **Guardrails**: [Guardrails AI](Vincio-vs-Guardrails-AI),
   [NeMo Guardrails](Vincio-vs-NeMo-Guardrails)
 - **Observability**: [LangSmith / Langfuse](Vincio-vs-LangSmith-and-Langfuse)
-- **Gateways**: [LiteLLM, Bifrost, Portkey](Litellm)
+- **Gateways**: [LiteLLM, Bifrost, Portkey](Vincio-vs-LiteLLM)

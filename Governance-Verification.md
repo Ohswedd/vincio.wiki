@@ -178,7 +178,7 @@ run, with a debuggable witness when it fails.
 - [Example: 09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#governance)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

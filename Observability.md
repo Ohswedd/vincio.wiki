@@ -166,13 +166,13 @@ and verifiable (`recording.put(store)` / `Recording.from_store`,
 
 ## Related
 
-- [Guide: Cost, reliability & scale](Cost-And-Reliability)
+- [Guide: Cost, reliability & scale](Cost-and-Reliability)
 - [Guide: Performance & streaming](Performance-and-Streaming)
 - [Example: 07_evaluation_observability.py](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py)
 - [Concept: Evaluation & continuous quality](Evaluation)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#optimization)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

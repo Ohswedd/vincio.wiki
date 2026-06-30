@@ -3,7 +3,7 @@
 An analytical answer is not finished when the number is computed. It ships as a
 *deliverable*: a figure a reader can trust and a report whose every claim and
 every figure is grounded. The charts rung turns a cited
-[query result](Governed-Text-To-Query) into an **analytical artifact** that
+[query result](Governed-Text-to-Query) into an **analytical artifact** that
 carries the two guarantees a deliverable needs — the same provenance a generated
 image carries, plus the cell-level lineage a cited answer carries.
 
@@ -132,12 +132,12 @@ credential binds the bytes and an edited byte stream is caught). See the
 ## Related
 
 - [Guide: Analyze data](Analyze-Data)
-- [Guide: Generate documents & media (`vincio.generation`)](Generate-Documents)
-- [Example: 17_charts_cited_artifacts.py](https://github.com/Ohswedd/vincio/blob/main/examples/17_charts_cited_artifacts.py)
+- [Guide: Generate documents & media (`vincio.generation`)](Generate-Documents-and-Media)
+- [Example: 13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py)
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

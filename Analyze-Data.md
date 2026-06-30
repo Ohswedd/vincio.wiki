@@ -57,7 +57,7 @@ result.verify(app.data_catalog())   # re-executes offline; catches a tampered so
 Every generated query is grounded to the registered schema, **structurally
 verified read-only** (a write, DDL, stacked statement, or injection is refused
 before it runs), cost-bounded, and carries cell-level provenance. See
-[Governed text-to-query and cell-level provenance](Governed-Text-To-Query).
+[Governed text-to-query and cell-level provenance](Governed-Text-to-Query).
 
 ## Let an agent do multi-step analysis
 
@@ -82,7 +82,7 @@ chart.verify(app.data_catalog())   # re-derives from the exact source cells
 
 A chart is **content-bound** (a C2PA credential bound to its rendered bytes) and
 **data-bound** (a back-reference to the source cells). See
-[Charts and cited analytical artifacts](Charts-And-Cited-Artifacts).
+[Charts and cited analytical artifacts](Charts-and-Cited-Artifacts).
 
 ## Govern the numbers with a semantic layer
 
@@ -103,7 +103,7 @@ A `SemanticLayer` defines measures, dimensions, and derived columns once so a
 question maps to a **governed metric** computed the same way however it is
 phrased; `app.metric_lineage(...)` resolves a metric to its base columns and
 source. See
-[The semantic layer and governed metrics](Semantic-Layer-And-Governed-Metrics).
+[The semantic layer and governed metrics](Semantic-Layer-and-Governed-Metrics).
 
 ## Process data far larger than memory
 
@@ -115,7 +115,7 @@ app.map_stream(stream, transform, at_scale=True) # per-chunk, on the BatchRunner
 
 `RowStream` iterates a source larger than memory in bounded chunks, and
 `aggregate_stream`'s working set tracks the number of groups, not rows. See
-[Streaming and out-of-core bulk processing](Streaming-And-Out-Of-Core).
+[Streaming and out-of-core bulk processing](Streaming-and-Out-of-Core).
 
 ## Analyze an unbounded event stream, window by window
 
@@ -137,7 +137,7 @@ unbounded stream — each closed window emits a result that cites the exact sour
 inside a footprint invariant to the event volume. `app.stream_analytics` audits
 every window and drives a **live** async feed (a queue, a websocket, a realtime
 session's events) as readily as a replayed log. See
-[Real-time and streaming analytics](Realtime-Streaming-Analytics).
+[Real-time and streaming analytics](Real-Time-Streaming-Analytics).
 
 ## Thread the whole plane into one signed narrative
 
@@ -183,13 +183,11 @@ See [Cross-org / federated analytics](Federated-Data-Engagement).
 
 ## Run it
 
-Examples [13](https://github.com/Ohswedd/vincio/blob/main/examples/13_tabular_evidence.py) through
-[20](https://github.com/Ohswedd/vincio/blob/main/examples/20_data_engagement.py) are heavily-commented, fully-offline
-programs for each step above, ending with the engagement capstone;
-[23](https://github.com/Ohswedd/vincio/blob/main/examples/23_realtime_streaming_analytics.py) walks the windowed
-real-time plane over a replayed event log, and
-[24](https://github.com/Ohswedd/vincio/blob/main/examples/24_federated_analytics.py) runs a governed metric across two
-organizations.
+[`13_data_and_analytics.py`](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py) is one
+heavily-commented, fully-offline tour of the entire data plane — a numbered
+section for each step above, from tabular evidence through the engagement
+capstone, the windowed real-time plane over a replayed event log, a governed
+metric across two organizations, and certified statistical claims.
 
 <!-- BEGIN GENERATED: related (vincio._docmap) -->
 
@@ -197,30 +195,21 @@ organizations.
 
 - [Concept: Tabular evidence](Tabular-Evidence)
 - [Concept: Profiling, sampling & quality rails](Dataset-Profiling)
-- [Concept: Governed text-to-query](Governed-Text-To-Query)
+- [Concept: Governed text-to-query](Governed-Text-to-Query)
 - [Concept: Data-analysis agent](Data-Analysis-Agent)
-- [Concept: Charts & cited artifacts](Charts-And-Cited-Artifacts)
-- [Concept: Streaming & out-of-core](Streaming-And-Out-Of-Core)
-- [Concept: Semantic layer & governed metrics](Semantic-Layer-And-Governed-Metrics)
-- [Concept: Real-time & streaming analytics](Realtime-Streaming-Analytics)
+- [Concept: Charts & cited artifacts](Charts-and-Cited-Artifacts)
+- [Concept: Streaming & out-of-core](Streaming-and-Out-of-Core)
+- [Concept: Semantic layer & governed metrics](Semantic-Layer-and-Governed-Metrics)
+- [Concept: Real-time & streaming analytics](Real-Time-Streaming-Analytics)
 - [Concept: Data engagement (the analytics capstone)](Data-Engagement)
 - [Concept: Cross-org / federated analytics](Federated-Data-Engagement)
-- [Guide: Generate documents & media (`vincio.generation`)](Generate-Documents)
+- [Guide: Generate documents & media (`vincio.generation`)](Generate-Documents-and-Media)
 - [Guide: Performance & streaming](Performance-and-Streaming)
-- [Example: 13_tabular_evidence.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_tabular_evidence.py)
-- [Example: 14_dataset_profiling.py](https://github.com/Ohswedd/vincio/blob/main/examples/14_dataset_profiling.py)
-- [Example: 15_governed_text_to_query.py](https://github.com/Ohswedd/vincio/blob/main/examples/15_governed_text_to_query.py)
-- [Example: 16_data_analysis_agent.py](https://github.com/Ohswedd/vincio/blob/main/examples/16_data_analysis_agent.py)
-- [Example: 17_charts_cited_artifacts.py](https://github.com/Ohswedd/vincio/blob/main/examples/17_charts_cited_artifacts.py)
-- [Example: 18_streaming_out_of_core.py](https://github.com/Ohswedd/vincio/blob/main/examples/18_streaming_out_of_core.py)
-- [Example: 19_semantic_layer_governed_metrics.py](https://github.com/Ohswedd/vincio/blob/main/examples/19_semantic_layer_governed_metrics.py)
-- [Example: 23_realtime_streaming_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/23_realtime_streaming_analytics.py)
-- [Example: 20_data_engagement.py](https://github.com/Ohswedd/vincio/blob/main/examples/20_data_engagement.py)
-- [Example: 24_federated_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/24_federated_analytics.py)
+- [Example: 13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py)
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

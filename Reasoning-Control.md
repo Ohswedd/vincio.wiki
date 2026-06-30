@@ -57,7 +57,7 @@ See [`examples/11_advanced_context.py`](https://github.com/Ohswedd/vincio/blob/m
 - [Concept: Prompt compiler](Prompt-Compiler)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#runs)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

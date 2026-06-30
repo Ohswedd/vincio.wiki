@@ -19,8 +19,8 @@ The capability examples that the recipes lean on:
 | Example | Shows |
 |---|---|
 | [Vertical packs](https://github.com/Ohswedd/vincio/blob/main/examples/10_interop_and_protocols.py) | a regulated domain configured in one `use_pack`, see [vertical packs](Vertical-Packs) |
-| [The Assistant](https://github.com/Ohswedd/vincio/blob/main/examples/01_quickstart.py) | a multi-turn chat product with tool approvals, see [the Assistant](Assistant) |
-| [The voice agent](https://github.com/Ohswedd/vincio/blob/main/examples/01_quickstart.py) | a grounded, guarded spoken assistant, see [voice & realtime](Realtime) |
+| [The Assistant](https://github.com/Ohswedd/vincio/blob/main/examples/01_quickstart.py) | a multi-turn chat product with tool approvals, see [the Assistant](Build-an-Assistant) |
+| [The voice agent](https://github.com/Ohswedd/vincio/blob/main/examples/01_quickstart.py) | a grounded, guarded spoken assistant, see [voice & realtime](Realtime-Voice-and-Streaming) |
 
 ## Contract redlining
 
@@ -53,7 +53,7 @@ draw on a chart slide and a metrics table alongside prose, and cite each.
 These recipes compose the same primitives the rest of the docs cover in depth:
 [build a RAG app](Build-a-RAG-App), [structured output](Structured-Output),
 [reliability & guardrails](Reliability-and-Guardrails), and
-[generate documents & media](Generate-Documents).
+[generate documents & media](Generate-Documents-and-Media).
 
 <!-- BEGIN GENERATED: related (vincio._docmap) -->
 
@@ -66,7 +66,7 @@ These recipes compose the same primitives the rest of the docs cover in depth:
 - [Concept: Prompt compiler](Prompt-Compiler)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#runs)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

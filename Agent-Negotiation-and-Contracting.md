@@ -180,7 +180,7 @@ hold and verify yourself. Everything that looks operational is something you run
 - [Example: 12_cross_org_economy.py](https://github.com/Ohswedd/vincio/blob/main/examples/12_cross_org_economy.py)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#governance)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

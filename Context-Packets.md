@@ -100,7 +100,7 @@ reference, the text lives once on the IR, and
 - [Concept: Retrieval (RAG)](Retrieval)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

@@ -8,7 +8,7 @@ raw column, and that metric compiles to SQL **one way everywhere**: the
 single-source discipline the governance refactors already use, brought to the data
 plane.
 
-This rung reuses the [governed query plane](Governed-Text-To-Query) rather than
+This rung reuses the [governed query plane](Governed-Text-to-Query) rather than
 growing a parallel stack: a metric compiles to a single read-only `SELECT` that is
 re-screened read-only, dry-run-grounded, executed where the data lives, and
 returned **cell-level cited** and offline-verifiable like any other query.
@@ -73,7 +73,7 @@ result.verify(layer, app.data_catalog()) # governed + re-derives from the bytes
 
 A question grounds to a metric (or dimension) when its name, its space-separated
 form, or one of its `synonyms` appears — the governed analogue of the offline
-[`HeuristicQueryPlanner`](Governed-Text-To-Query); a question that names no
+[`HeuristicQueryPlanner`](Governed-Text-to-Query); a question that names no
 defined metric grounds to nothing rather than guessing. The natural-language
 question is **injection-screened** with the same detector the text rails use before
 it grounds, and the compiled SQL is re-screened read-only, so a metric can never
@@ -95,7 +95,7 @@ than crashing.
 ## The result is provably the governed metric
 
 A [`MetricResult`](https://github.com/Ohswedd/vincio/blob/main/vincio/data/semantic.py) wraps the cell-cited
-[`QueryResult`](Governed-Text-To-Query) with the `MetricQuery` it answered and
+[`QueryResult`](Governed-Text-to-Query) with the `MetricQuery` it answered and
 the layer's content hash. `MetricResult.verify` proves three things from the bytes
 alone:
 
@@ -161,7 +161,7 @@ identical to the governed query it reuses.
 
 ## See also
 
-- [Governed text-to-query and cell-level provenance](Governed-Text-To-Query) — the query plane a metric compiles to and the cell-level lineage it inherits.
+- [Governed text-to-query and cell-level provenance](Governed-Text-to-Query) — the query plane a metric compiles to and the cell-level lineage it inherits.
 - [Tabular evidence and the compact encoder](Tabular-Evidence) — the typed, columnar `Dataset` a layer is defined over.
 - [The data-analysis agent](Data-Analysis-Agent) — the multi-step EDA that explores the same governed query plane.
 
@@ -170,11 +170,11 @@ identical to the governed query it reuses.
 ## Related
 
 - [Guide: Analyze data](Analyze-Data)
-- [Example: 19_semantic_layer_governed_metrics.py](https://github.com/Ohswedd/vincio/blob/main/examples/19_semantic_layer_governed_metrics.py)
+- [Example: 13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py)
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

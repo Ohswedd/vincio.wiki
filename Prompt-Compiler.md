@@ -71,7 +71,7 @@ Run them with `vincio prompt lint prompts/`.
 - [Concept: The ergonomic front door](Ergonomic-Surface)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#runs)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

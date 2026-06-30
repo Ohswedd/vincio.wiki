@@ -11,7 +11,7 @@ facades (`app.runs` / `app.knowledge` / `app.governance` / `app.optimization`
 It covers **205** public `ContextApp` methods. It is gated for coverage:
 every public `app.*` verb appears here, every link resolves, and every concept
 reaches a guide, an example, and a reference anchor. For the exhaustive
-docstring-driven symbol index see [api-generated.md](API-Generated); for the
+docstring-driven symbol index see [api-generated.md](API-Reference-Generated); for the
 curated narrative see [api.md](API-Reference); for a staged reading order see the
 [learning path](Learning-Path).
 
@@ -125,7 +125,7 @@ Guides: [Computer-use action plane](Computer-Use) · Examples: [04_agents_and_to
 
 Cited DOCX/PDF/PPTX/HTML/Markdown, redlines, image generation, and TTS with C2PA provenance flowing out of a run.
 
-Guides: [Generate documents & media (`vincio.generation`)](Generate-Documents) · Examples: [09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py) · Reference: [Runs](API-Reference#runs)
+Guides: [Generate documents & media (`vincio.generation`)](Generate-Documents-and-Media) · Examples: [09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py) · Reference: [Runs](API-Reference#runs)
 
 | Method | What it does |
 |---|---|
@@ -172,7 +172,7 @@ Concept: [Retrieval (RAG)](Retrieval) · Guides: [build a RAG app](Build-a-RAG-A
 
 Layered, guarded, decaying, conflict-resolving, privacy-scoped memory with hybrid vector+graph recall and as-of correction.
 
-Concept: [Memory](Memory) · Guides: [Build a chat product: the Assistant](Assistant), [close the loop](Close-the-Loop) · Examples: [03_memory.py](https://github.com/Ohswedd/vincio/blob/main/examples/03_memory.py) · Reference: [Knowledge](API-Reference#knowledge)
+Concept: [Memory](Memory) · Guides: [Build a chat product: the Assistant](Build-an-Assistant), [close the loop](Close-the-Loop) · Examples: [03_memory.py](https://github.com/Ohswedd/vincio/blob/main/examples/03_memory.py) · Reference: [Knowledge](API-Reference#knowledge)
 
 | Method | What it does |
 |---|---|
@@ -185,7 +185,7 @@ Concept: [Memory](Memory) · Guides: [Build a chat product: the Assistant](Assis
 
 Audio transcripts and video brought in as first-class evidence the compiler scores beside text and images.
 
-Guides: [Connect external data sources](Connect-Data-Sources), [Native video understanding & generation](Video) · Examples: [02_retrieval_rag.py](https://github.com/Ohswedd/vincio/blob/main/examples/02_retrieval_rag.py) · Reference: [Knowledge](API-Reference#knowledge)
+Guides: [Connect external data sources](Connect-Data-Sources), [Native video understanding & generation](Video-Understanding-and-Generation) · Examples: [02_retrieval_rag.py](https://github.com/Ohswedd/vincio/blob/main/examples/02_retrieval_rag.py) · Reference: [Knowledge](API-Reference#knowledge)
 
 | Method | What it does |
 |---|---|
@@ -196,7 +196,7 @@ Guides: [Connect external data sources](Connect-Data-Sources), [Native video und
 
 A typed, columnar Dataset, a lossless header-once encoder, and TableEvidence the compiler scores token-cheap.
 
-Concept: [Tabular evidence](Tabular-Evidence) · Guides: [Analyze data](Analyze-Data) · Examples: [13_tabular_evidence.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_tabular_evidence.py) · Reference: [Knowledge](API-Reference#knowledge)
+Concept: [Tabular evidence](Tabular-Evidence) · Guides: [Analyze data](Analyze-Data) · Examples: [13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py) · Reference: [Knowledge](API-Reference#knowledge)
 
 | Method | What it does |
 |---|---|
@@ -208,7 +208,7 @@ Concept: [Tabular evidence](Tabular-Evidence) · Guides: [Analyze data](Analyze-
 
 Bounded-memory profiling, reservoir/stratified sampling, fit-to-window under a token budget, and deterministic quality screening.
 
-Concept: [Profiling, sampling & quality rails](Dataset-Profiling) · Guides: [Analyze data](Analyze-Data) · Examples: [14_dataset_profiling.py](https://github.com/Ohswedd/vincio/blob/main/examples/14_dataset_profiling.py) · Reference: [Knowledge](API-Reference#knowledge)
+Concept: [Profiling, sampling & quality rails](Dataset-Profiling) · Guides: [Analyze data](Analyze-Data) · Examples: [13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py) · Reference: [Knowledge](API-Reference#knowledge)
 
 | Method | What it does |
 |---|---|
@@ -221,7 +221,7 @@ Concept: [Profiling, sampling & quality rails](Dataset-Profiling) · Guides: [An
 
 A question grounded to a read-only-verified, cost-bounded query with cell-level provenance that verifies offline.
 
-Concept: [Governed text-to-query](Governed-Text-To-Query) · Guides: [Analyze data](Analyze-Data) · Examples: [15_governed_text_to_query.py](https://github.com/Ohswedd/vincio/blob/main/examples/15_governed_text_to_query.py) · Reference: [Knowledge](API-Reference#knowledge)
+Concept: [Governed text-to-query](Governed-Text-to-Query) · Guides: [Analyze data](Analyze-Data) · Examples: [13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py) · Reference: [Knowledge](API-Reference#knowledge)
 
 | Method | What it does |
 |---|---|
@@ -231,7 +231,7 @@ Concept: [Governed text-to-query](Governed-Text-To-Query) · Guides: [Analyze da
 
 A bounded plan → query → inspect → refine → synthesize loop producing a cited narrative that verifies offline.
 
-Concept: [Data-analysis agent](Data-Analysis-Agent) · Guides: [Analyze data](Analyze-Data) · Examples: [16_data_analysis_agent.py](https://github.com/Ohswedd/vincio/blob/main/examples/16_data_analysis_agent.py) · Reference: [Knowledge](API-Reference#knowledge)
+Concept: [Data-analysis agent](Data-Analysis-Agent) · Guides: [Analyze data](Analyze-Data) · Examples: [13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py) · Reference: [Knowledge](API-Reference#knowledge)
 
 | Method | What it does |
 |---|---|
@@ -241,7 +241,7 @@ Concept: [Data-analysis agent](Data-Analysis-Agent) · Guides: [Analyze data](An
 
 A spec-driven chart that is content-bound (C2PA) and data-bound (a back-reference to the exact source cells).
 
-Concept: [Charts & cited artifacts](Charts-And-Cited-Artifacts) · Guides: [Analyze data](Analyze-Data), [Generate documents & media (`vincio.generation`)](Generate-Documents) · Examples: [17_charts_cited_artifacts.py](https://github.com/Ohswedd/vincio/blob/main/examples/17_charts_cited_artifacts.py) · Reference: [Knowledge](API-Reference#knowledge)
+Concept: [Charts & cited artifacts](Charts-and-Cited-Artifacts) · Guides: [Analyze data](Analyze-Data), [Generate documents & media (`vincio.generation`)](Generate-Documents-and-Media) · Examples: [13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py) · Reference: [Knowledge](API-Reference#knowledge)
 
 | Method | What it does |
 |---|---|
@@ -251,7 +251,7 @@ Concept: [Charts & cited artifacts](Charts-And-Cited-Artifacts) · Guides: [Anal
 
 A lazy, re-iterable RowStream over a source larger than memory, a bounded-memory group-by, and a streaming candidate pre-filter.
 
-Concept: [Streaming & out-of-core](Streaming-And-Out-Of-Core) · Guides: [Analyze data](Analyze-Data), [Performance & streaming](Performance-and-Streaming) · Examples: [18_streaming_out_of_core.py](https://github.com/Ohswedd/vincio/blob/main/examples/18_streaming_out_of_core.py) · Reference: [Knowledge](API-Reference#knowledge)
+Concept: [Streaming & out-of-core](Streaming-and-Out-of-Core) · Guides: [Analyze data](Analyze-Data), [Performance & streaming](Performance-and-Streaming) · Examples: [13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py) · Reference: [Knowledge](API-Reference#knowledge)
 
 | Method | What it does |
 |---|---|
@@ -263,7 +263,7 @@ Concept: [Streaming & out-of-core](Streaming-And-Out-Of-Core) · Guides: [Analyz
 
 Measures, dimensions, and derived columns defined once so a question maps to a governed metric computed one way everywhere.
 
-Concept: [Semantic layer & governed metrics](Semantic-Layer-And-Governed-Metrics) · Guides: [Analyze data](Analyze-Data) · Examples: [19_semantic_layer_governed_metrics.py](https://github.com/Ohswedd/vincio/blob/main/examples/19_semantic_layer_governed_metrics.py) · Reference: [Knowledge](API-Reference#knowledge)
+Concept: [Semantic layer & governed metrics](Semantic-Layer-and-Governed-Metrics) · Guides: [Analyze data](Analyze-Data) · Examples: [13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py) · Reference: [Knowledge](API-Reference#knowledge)
 
 | Method | What it does |
 |---|---|
@@ -275,7 +275,7 @@ Concept: [Semantic layer & governed metrics](Semantic-Layer-And-Governed-Metrics
 
 The profiling, query, governed-metric, and quality primitives over an unbounded event stream, windowed (tumbling / sliding / session) inside a bounded footprint.
 
-Concept: [Real-time & streaming analytics](Realtime-Streaming-Analytics) · Guides: [Analyze data](Analyze-Data) · Examples: [23_realtime_streaming_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/23_realtime_streaming_analytics.py) · Reference: [Knowledge](API-Reference#knowledge)
+Concept: [Real-time & streaming analytics](Real-Time-Streaming-Analytics) · Guides: [Analyze data](Analyze-Data) · Examples: [13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py) · Reference: [Knowledge](API-Reference#knowledge)
 
 | Method | What it does |
 |---|---|
@@ -285,7 +285,7 @@ Concept: [Real-time & streaming analytics](Realtime-Streaming-Analytics) · Guid
 
 The whole analytics plane threaded into a hash-chained, signed, data-bound DataNarrative that verifies offline.
 
-Concept: [Data engagement (the analytics capstone)](Data-Engagement) · Guides: [Analyze data](Analyze-Data) · Examples: [20_data_engagement.py](https://github.com/Ohswedd/vincio/blob/main/examples/20_data_engagement.py) · Reference: [Knowledge](API-Reference#knowledge)
+Concept: [Data engagement (the analytics capstone)](Data-Engagement) · Guides: [Analyze data](Analyze-Data) · Examples: [13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py) · Reference: [Knowledge](API-Reference#knowledge)
 
 | Method | What it does |
 |---|---|
@@ -295,7 +295,7 @@ Concept: [Data engagement (the analytics capstone)](Data-Engagement) · Guides: 
 
 A governed metric run across organizations over the cross-org fabric: only the aggregated, cell-cited MetricResult crosses (never the raw rows), reconciled into a signed, data-bound FederatedNarrative that verifies offline.
 
-Concept: [Cross-org / federated analytics](Federated-Data-Engagement) · Guides: [Analyze data](Analyze-Data) · Examples: [24_federated_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/24_federated_analytics.py) · Reference: [Knowledge](API-Reference#knowledge)
+Concept: [Cross-org / federated analytics](Federated-Data-Engagement) · Guides: [Analyze data](Analyze-Data) · Examples: [13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py) · Reference: [Knowledge](API-Reference#knowledge)
 
 | Method | What it does |
 |---|---|
@@ -364,7 +364,7 @@ Guides: [Differential-privacy memory & training](Differential-Privacy) · Exampl
 
 DID-based self-certifying identity, attenuating delegation chains, and signed, verifiable credentials folded into admission.
 
-Guides: [Agent identity, delegation & cryptographic accountability](Agent-Identity) · Examples: [09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py) · Reference: [Governance](API-Reference#governance)
+Guides: [Agent identity, delegation & cryptographic accountability](Agent-Identity-and-Delegation) · Examples: [09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py) · Reference: [Governance](API-Reference#governance)
 
 | Method | What it does |
 |---|---|
@@ -387,7 +387,7 @@ Guides: [Formal verification of governance invariants](Governance-Verification) 
 
 Proof-carrying answers checked by deterministic kernels (including the statistical trend / correlation / interval / forecast kernels that certify an analytical claim and refute correlation stated as causation), runtime behaviour shielding, and proof-carrying synthesized programs.
 
-Guides: [Verified reasoning & neuro-symbolic certificates](Verified-Reasoning) · Examples: [09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py), [25_statistical_certificates.py](https://github.com/Ohswedd/vincio/blob/main/examples/25_statistical_certificates.py) · Reference: [Governance](API-Reference#governance)
+Guides: [Verified reasoning & neuro-symbolic certificates](Verified-Reasoning) · Examples: [09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py), [13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py) · Reference: [Governance](API-Reference#governance)
 
 | Method | What it does |
 |---|---|
@@ -401,7 +401,7 @@ Guides: [Verified reasoning & neuro-symbolic certificates](Verified-Reasoning) �
 
 An assurance argument tree bound to the platform's own verdicts, with freshness horizons, incidents, and a certification report.
 
-Guides: [Continuous assurance cases & production certification](Assurance) · Examples: [09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py) · Reference: [Governance](API-Reference#governance)
+Guides: [Continuous assurance cases & production certification](Assurance-and-Certification) · Examples: [09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py) · Reference: [Governance](API-Reference#governance)
 
 | Method | What it does |
 |---|---|
@@ -412,7 +412,7 @@ Guides: [Continuous assurance cases & production certification](Assurance) · Ex
 
 A bounded offer/counter-offer bargain that mints a typed, signed, offline-verifiable Contract enforced like any other budget.
 
-Guides: [agent negotiation & contracting](Negotiation) · Examples: [12_cross_org_economy.py](https://github.com/Ohswedd/vincio/blob/main/examples/12_cross_org_economy.py) · Reference: [Governance](API-Reference#governance)
+Guides: [agent negotiation & contracting](Agent-Negotiation-and-Contracting) · Examples: [12_cross_org_economy.py](https://github.com/Ohswedd/vincio/blob/main/examples/12_cross_org_economy.py) · Reference: [Governance](API-Reference#governance)
 
 | Method | What it does |
 |---|---|
@@ -425,7 +425,7 @@ Guides: [agent negotiation & contracting](Negotiation) · Examples: [12_cross_or
 
 Durable, compensating sagas across organizations over A2A and the negotiated contract, resumable and hash-chained.
 
-Guides: [cross-org workflow choreography](Choreography) · Examples: [12_cross_org_economy.py](https://github.com/Ohswedd/vincio/blob/main/examples/12_cross_org_economy.py) · Reference: [Governance](API-Reference#governance)
+Guides: [cross-org workflow choreography](Cross-Org-Choreography) · Examples: [12_cross_org_economy.py](https://github.com/Ohswedd/vincio/blob/main/examples/12_cross_org_economy.py) · Reference: [Governance](API-Reference#governance)
 
 | Method | What it does |
 |---|---|
@@ -439,7 +439,7 @@ Guides: [cross-org workflow choreography](Choreography) · Examples: [12_cross_o
 
 Metered, signed, offline-verifiable settlement of delivered work; multilateral netting; arbitration; portable reputation; collateral; solvency proofs; and the cross-org engagement capstone.
 
-Guides: [agent-to-agent settlement & metering](Settlement) · Examples: [12_cross_org_economy.py](https://github.com/Ohswedd/vincio/blob/main/examples/12_cross_org_economy.py) · Reference: [Governance](API-Reference#governance)
+Guides: [agent-to-agent settlement & metering](Settlement-and-Metering) · Examples: [12_cross_org_economy.py](https://github.com/Ohswedd/vincio/blob/main/examples/12_cross_org_economy.py) · Reference: [Governance](API-Reference#governance)
 
 | Method | What it does |
 |---|---|
@@ -483,7 +483,7 @@ _Make it better and cheaper: cost, evaluation, self-improvement, routing, cachin
 
 A per-run cost report, cost budgets, provider resolution, and prompt caching.
 
-Guides: [Cost, reliability & scale](Cost-And-Reliability) · Examples: [07_evaluation_observability.py](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py) · Reference: [Optimization](API-Reference#optimization)
+Guides: [Cost, reliability & scale](Cost-and-Reliability) · Examples: [07_evaluation_observability.py](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py) · Reference: [Optimization](API-Reference#optimization)
 
 | Method | What it does |
 |---|---|
@@ -496,13 +496,13 @@ Guides: [Cost, reliability & scale](Cost-And-Reliability) · Examples: [07_evalu
 
 One trace, one cost, and one hash-chained audit entry per run, with OpenTelemetry export, a local viewer, and a served alerting plane.
 
-Concept: [Observability](Observability) · Guides: [Cost, reliability & scale](Cost-And-Reliability), [Performance & streaming](Performance-and-Streaming) · Examples: [07_evaluation_observability.py](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py) · Reference: [Optimization](API-Reference#optimization)
+Concept: [Observability](Observability) · Guides: [Cost, reliability & scale](Cost-and-Reliability), [Performance & streaming](Performance-and-Streaming) · Examples: [07_evaluation_observability.py](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py) · Reference: [Optimization](API-Reference#optimization)
 
 ### Energy & carbon accounting
 
 A deterministic, offline per-run energy/carbon estimate on the cost-report surface, budgeted and refused like a dollar.
 
-Guides: [Cost, reliability & scale](Cost-And-Reliability) · Examples: [11_advanced_context.py](https://github.com/Ohswedd/vincio/blob/main/examples/11_advanced_context.py) · Reference: [Optimization](API-Reference#optimization)
+Guides: [Cost, reliability & scale](Cost-and-Reliability) · Examples: [11_advanced_context.py](https://github.com/Ohswedd/vincio/blob/main/examples/11_advanced_context.py) · Reference: [Optimization](API-Reference#optimization)
 
 | Method | What it does |
 |---|---|
@@ -549,7 +549,7 @@ Guides: [close the loop](Close-the-Loop), [optimize prompts, context, and routin
 
 Cost/latency routing over registry pricing, model cascades, guarded bandits, and swap-regression rotation with canary and shadow.
 
-Guides: [Cost, reliability & scale](Cost-And-Reliability) · Examples: [08_optimization_self_improvement.py](https://github.com/Ohswedd/vincio/blob/main/examples/08_optimization_self_improvement.py) · Reference: [Optimization](API-Reference#optimization)
+Guides: [Cost, reliability & scale](Cost-and-Reliability) · Examples: [08_optimization_self_improvement.py](https://github.com/Ohswedd/vincio/blob/main/examples/08_optimization_self_improvement.py) · Reference: [Optimization](API-Reference#optimization)
 
 | Method | What it does |
 |---|---|
@@ -611,7 +611,7 @@ Guides: [Model Context Protocol (MCP)](MCP-Client-and-Server), [Agent-to-Agent (
 
 Bidirectional voice/realtime sessions with VAD, interruption, and in-session tools through the permissioned runtime.
 
-Guides: [Voice & realtime (optional module)](Realtime) · Examples: [10_interop_and_protocols.py](https://github.com/Ohswedd/vincio/blob/main/examples/10_interop_and_protocols.py) · Reference: [Serving](API-Reference#serving)
+Guides: [Voice & realtime (optional module)](Realtime-Voice-and-Streaming) · Examples: [10_interop_and_protocols.py](https://github.com/Ohswedd/vincio/blob/main/examples/10_interop_and_protocols.py) · Reference: [Serving](API-Reference#serving)
 
 | Method | What it does |
 |---|---|
@@ -631,7 +631,7 @@ Guides: [the governed agent fabric (registry & discovery)](Agent-Fabric) · Exam
 
 The dependency-free context-engineering core packaged for constrained and browser targets, parity-not-a-fork.
 
-Guides: [Edge / WASM in-process runtime](Edge) · Examples: [11_advanced_context.py](https://github.com/Ohswedd/vincio/blob/main/examples/11_advanced_context.py) · Reference: [Serving](API-Reference#serving)
+Guides: [Edge / WASM in-process runtime](Edge-and-WASM-Runtime) · Examples: [11_advanced_context.py](https://github.com/Ohswedd/vincio/blob/main/examples/11_advanced_context.py) · Reference: [Serving](API-Reference#serving)
 
 | Method | What it does |
 |---|---|

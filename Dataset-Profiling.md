@@ -132,7 +132,7 @@ finding.
 
 Profiling, sampling, fit-in-window, and quality rails are the representation rung
 of the data plane. The analyst rung —
-[governed text-to-query and cell-level provenance](Governed-Text-To-Query) —
+[governed text-to-query and cell-level provenance](Governed-Text-to-Query) —
 ships next on top of it; the data-analysis agent and charts are later rungs (see
 the [roadmap](https://github.com/Ohswedd/vincio/blob/main/ROADMAP.md)). Nothing here calls a database or a network:
 `vincio.data` is deterministic, dependency-free, and offline.
@@ -142,11 +142,11 @@ the [roadmap](https://github.com/Ohswedd/vincio/blob/main/ROADMAP.md)). Nothing 
 ## Related
 
 - [Guide: Analyze data](Analyze-Data)
-- [Example: 14_dataset_profiling.py](https://github.com/Ohswedd/vincio/blob/main/examples/14_dataset_profiling.py)
+- [Example: 13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py)
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

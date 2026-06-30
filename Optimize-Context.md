@@ -91,7 +91,7 @@ for advice in report.advice:
 - [Example: 08_optimization_self_improvement.py](https://github.com/Ohswedd/vincio/blob/main/examples/08_optimization_self_improvement.py)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#runs)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

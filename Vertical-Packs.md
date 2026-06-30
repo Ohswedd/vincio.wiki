@@ -55,7 +55,7 @@ including the **string fields of a structured output**, not just free text, so a
 `clinical_answer` or `kyc_assessment` never ships an SSN or account number the
 rail caught. The schema and field types are preserved; the raw model emission is
 left intact on the trace (trace content capture is
-[off by default](Cost-And-Reliability)).
+[off by default](Cost-and-Reliability)).
 
 ## Residency: fail-closed, offline-first
 
@@ -115,7 +115,7 @@ _Recipes & extending Vincio:_
 - [Integrations: providers, vector stores, and frameworks](Integrations)
 - [Plugins: extend Vincio from a separate package](Plugins)
 - [Reference: capability map](Capability-Map)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

@@ -171,7 +171,7 @@ q.judge_trusted(threshold=0.6)
 - [Concept: Observability](Observability)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#optimization)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

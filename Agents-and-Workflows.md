@@ -341,7 +341,7 @@ rollouts before acting so a wrong move costs a simulated step, not a live one.
 - [Concept: Prompt compiler](Prompt-Compiler)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#runs)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

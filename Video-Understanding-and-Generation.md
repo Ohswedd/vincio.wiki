@@ -108,7 +108,7 @@ the hash-chained audit log with the provenance binding.
 ## See also
 
 - `examples/02_retrieval_rag.py`, a fully offline walkthrough.
-- [Generate documents & media](Generate-Documents), the image / speech / document
+- [Generate documents & media](Generate-Documents-and-Media), the image / speech / document
   output modalities video sits beside.
 - The `video` VincioBench family and its SLOs (`video_temporal_grounding`,
   `video_generation_provenance_bound`, `video_first_class_evidence`).
@@ -122,7 +122,7 @@ the hash-chained audit log with the provenance binding.
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

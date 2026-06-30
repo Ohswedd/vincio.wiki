@@ -547,14 +547,14 @@ canary-gated deploy. See
 ## Related
 
 - [Concept: Memory](Memory)
-- [Guide: Build a chat product: the Assistant](Assistant)
+- [Guide: Build a chat product: the Assistant](Build-an-Assistant)
 - [Guide: optimize prompts, context, and routing](Optimize-Context)
 - [Example: 03_memory.py](https://github.com/Ohswedd/vincio/blob/main/examples/03_memory.py)
 - [Example: 08_optimization_self_improvement.py](https://github.com/Ohswedd/vincio/blob/main/examples/08_optimization_self_improvement.py)
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

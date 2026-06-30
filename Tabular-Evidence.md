@@ -143,11 +143,11 @@ and offline.
 ## Related
 
 - [Guide: Analyze data](Analyze-Data)
-- [Example: 13_tabular_evidence.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_tabular_evidence.py)
+- [Example: 13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py)
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

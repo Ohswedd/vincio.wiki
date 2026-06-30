@@ -57,15 +57,15 @@ narrative = fed.seal()      # signed, hash-chained FederatedNarrative
 `run` is the convenience over the granular `negotiate` / `dispatch` / `reconcile`
 verbs. Each org is a [`FederatedMember`](https://github.com/Ohswedd/vincio/blob/main/vincio/data/federated.py) binding an
 org id to its *own* `ContextApp` — its catalog, its
-[semantic layer](Semantic-Layer-And-Governed-Metrics), its consent ledger and
+[semantic layer](Semantic-Layer-and-Governed-Metrics), its consent ledger and
 privacy accountant, its audit chain.
 
 ## The raw rows never cross — only the aggregate does
 
 `dispatch` builds a contract-governed `Saga` with one step per org. Each step runs
-that org's **own** [`query_metric`](Semantic-Layer-And-Governed-Metrics)
+that org's **own** [`query_metric`](Semantic-Layer-and-Governed-Metrics)
 *locally* and returns only the typed, aggregated, cell-cited
-[`MetricResult`](Semantic-Layer-And-Governed-Metrics). The raw rows stay home —
+[`MetricResult`](Semantic-Layer-and-Governed-Metrics). The raw rows stay home —
 they are never serialized into the dispatch, the journal, or the narrative; the
 only thing that crosses a trust boundary is a group-by aggregate. Because the
 metric runs through each org's semantic layer, the grouping attributes are the
@@ -145,19 +145,19 @@ budget, and the contributor floor each refuse a non-compliant round).
 ## See also
 
 - [The data engagement](Data-Engagement) — the single-org analytics capstone this extends.
-- [The semantic layer and governed metrics](Semantic-Layer-And-Governed-Metrics) — the governed metric each org runs locally.
-- [Real-time and streaming analytics](Realtime-Streaming-Analytics) — the same governed metric over an unbounded event stream.
+- [The semantic layer and governed metrics](Semantic-Layer-and-Governed-Metrics) — the governed metric each org runs locally.
+- [Real-time and streaming analytics](Real-Time-Streaming-Analytics) — the same governed metric over an unbounded event stream.
 
 <!-- BEGIN GENERATED: related (vincio._docmap) -->
 
 ## Related
 
 - [Guide: Analyze data](Analyze-Data)
-- [Example: 24_federated_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/24_federated_analytics.py)
+- [Example: 13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py)
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

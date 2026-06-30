@@ -163,14 +163,14 @@ See `examples/09_security_governance.py` for an end-to-end, offline run.
 
 ## Related
 
-- [Concept: Charts & cited artifacts](Charts-And-Cited-Artifacts)
+- [Concept: Charts & cited artifacts](Charts-and-Cited-Artifacts)
 - [Guide: Analyze data](Analyze-Data)
 - [Example: 09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py)
-- [Example: 17_charts_cited_artifacts.py](https://github.com/Ohswedd/vincio/blob/main/examples/17_charts_cited_artifacts.py)
+- [Example: 13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py)
 - [Concept: Prompt compiler](Prompt-Compiler)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#runs)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

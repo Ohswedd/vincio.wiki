@@ -116,7 +116,7 @@ app through the core model, building a real application, evaluation, orchestrati
 governance, and the cross-organization economy. It is the spine; each stage links
 the concepts, guides, and examples in the order you need them.
 
-For the exhaustive map see the [documentation index](Readme); for every
+For the exhaustive map see the [documentation index](Documentation-Index); for every
 `app.*` verb and the page that documents it, the
 [capability map](Capability-Map). Jumping straight in:
 

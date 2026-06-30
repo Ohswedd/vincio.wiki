@@ -20,26 +20,27 @@ pip install "vincio[all]"   # every optional integration
 
 - **[Context Packets](Context-Packets)**
 - **[Prompt Compiler](Prompt-Compiler)**
-- **[Memory](Memory)**
 - **[Retrieval](Retrieval)**
+- **[Memory](Memory)**
 - **[Agents and Workflows](Agents-and-Workflows)**
 - **[Evaluation](Evaluation)**
 - **[Observability](Observability)**
-- **[Charts And Cited Artifacts](Charts-And-Cited-Artifacts)**
-- **[Data Analysis Agent](Data-Analysis-Agent)**
-- **[Data Engagement](Data-Engagement)**
-- **[Dataset Profiling](Dataset-Profiling)**
 - **[Ergonomic Surface](Ergonomic-Surface)**
-- **[Federated Data Engagement](Federated-Data-Engagement)**
-- **[Governed Text To Query](Governed-Text-To-Query)**
-- **[Realtime Streaming Analytics](Realtime-Streaming-Analytics)**
-- **[Semantic Layer And Governed Metrics](Semantic-Layer-And-Governed-Metrics)**
-- **[Streaming And Out Of Core](Streaming-And-Out-Of-Core)**
 - **[Tabular Evidence](Tabular-Evidence)**
+- **[Dataset Profiling](Dataset-Profiling)**
+- **[Governed Text-to-Query](Governed-Text-to-Query)**
+- **[Data Analysis Agent](Data-Analysis-Agent)**
+- **[Charts and Cited Artifacts](Charts-and-Cited-Artifacts)**
+- **[Streaming and Out-of-Core](Streaming-and-Out-of-Core)**
+- **[Semantic Layer and Governed Metrics](Semantic-Layer-and-Governed-Metrics)**
+- **[Real-Time Streaming Analytics](Real-Time-Streaming-Analytics)**
+- **[Data Engagement](Data-Engagement)**
+- **[Federated Data Engagement](Federated-Data-Engagement)**
 
 ## Guides
 
 - **[Build a RAG App](Build-a-RAG-App)**
+- **[Build an Assistant](Build-an-Assistant)**
 - **[Connect Data Sources](Connect-Data-Sources)**
 - **[Structured Output](Structured-Output)**
 - **[Reliability and Guardrails](Reliability-and-Guardrails)**
@@ -50,60 +51,59 @@ pip install "vincio[all]"   # every optional integration
 - **[Agentic Evaluation](Agentic-Evaluation)**
 - **[Optimize Context](Optimize-Context)**
 - **[Close the Loop](Close-the-Loop)**
+- **[Reasoning Control](Reasoning-Control)**
+- **[Verified Reasoning](Verified-Reasoning)**
+- **[Analyze Data](Analyze-Data)**
+- **[Generate Documents and Media](Generate-Documents-and-Media)**
+- **[Realtime Voice and Streaming](Realtime-Voice-and-Streaming)**
 - **[Performance and Streaming](Performance-and-Streaming)**
-- **[Integrations](Integrations)**
+- **[Cost and Reliability](Cost-and-Reliability)**
+- **[Edge and WASM Runtime](Edge-and-WASM-Runtime)**
+- **[Computer Use](Computer-Use)**
+- **[Video Understanding and Generation](Video-Understanding-and-Generation)**
 - **[MCP Client and Server](MCP-Client-and-Server)**
 - **[A2A Agent-to-Agent](A2A-Agent-to-Agent)**
+- **[Agent Fabric](Agent-Fabric)**
 - **[Agent Skills](Agent-Skills)**
-- **[Reasoning Control](Reasoning-Control)**
+- **[Agent Identity and Delegation](Agent-Identity-and-Delegation)**
+- **[Agent Negotiation and Contracting](Agent-Negotiation-and-Contracting)**
+- **[Cross-Org Choreography](Cross-Org-Choreography)**
+- **[Settlement and Metering](Settlement-and-Metering)**
+- **[Governance](Governance)**
+- **[Governance Verification](Governance-Verification)**
+- **[Differential Privacy](Differential-Privacy)**
+- **[Assurance and Certification](Assurance-and-Certification)**
+- **[Skill Acquisition](Skill-Acquisition)**
+- **[Vertical Packs](Vertical-Packs)**
+- **[Plugins](Plugins)**
+- **[Integrations](Integrations)**
+- **[Cookbook](Cookbook)**
 - **[Migrate from LangChain](Migrate-from-LangChain)**
 - **[Migrate from LlamaIndex](Migrate-from-LlamaIndex)**
 - **[Migrate from Ragas](Migrate-from-Ragas)**
 - **[Migrate from Mem0](Migrate-from-Mem0)**
-- **[Agent Fabric](Agent-Fabric)**
-- **[Agent Identity](Agent-Identity)**
-- **[Analyze Data](Analyze-Data)**
-- **[Assistant](Assistant)**
-- **[Assurance](Assurance)**
-- **[Choreography](Choreography)**
-- **[Computer Use](Computer-Use)**
-- **[Cookbook](Cookbook)**
-- **[Cost And Reliability](Cost-And-Reliability)**
-- **[Differential Privacy](Differential-Privacy)**
-- **[Edge](Edge)**
-- **[Generate Documents](Generate-Documents)**
-- **[Governance](Governance)**
-- **[Governance Verification](Governance-Verification)**
-- **[Negotiation](Negotiation)**
-- **[Plugins](Plugins)**
-- **[Realtime](Realtime)**
-- **[Settlement](Settlement)**
-- **[Skill Acquisition](Skill-Acquisition)**
-- **[Verified Reasoning](Verified-Reasoning)**
-- **[Vertical Packs](Vertical-Packs)**
-- **[Video](Video)**
 
 ## Reference
 
 - **[API Reference](API-Reference)**
+- **[API Reference (Generated)](API-Reference-Generated)**
+- **[Capability Map](Capability-Map)**
 - **[CLI Reference](CLI-Reference)**
 - **[Configuration](Configuration)**
+- **[Error Reference](Error-Reference)**
+- **[Typing](Typing)**
 - **[API Stability and Deprecation](API-Stability-and-Deprecation)**
 - **[Performance and Quality SLOs](Performance-and-Quality-SLOs)**
-- **[API Generated](API-Generated)**
-- **[Capability Map](Capability-Map)**
-- **[Errors](Errors)**
-- **[Typing](Typing)**
 
 ## Comparisons
 
-- **[Litellm](Litellm)**
 - **[Vincio vs CrewAI](Vincio-vs-CrewAI)**
 - **[Vincio vs DeepEval](Vincio-vs-DeepEval)**
 - **[Vincio vs DSPy](Vincio-vs-DSPy)**
 - **[Vincio vs Guardrails AI](Vincio-vs-Guardrails-AI)**
 - **[Vincio vs LangChain](Vincio-vs-LangChain)**
 - **[Vincio vs LangSmith and Langfuse](Vincio-vs-LangSmith-and-Langfuse)**
+- **[Vincio vs LiteLLM](Vincio-vs-LiteLLM)**
 - **[Vincio vs LlamaIndex](Vincio-vs-LlamaIndex)**
 - **[Vincio vs Mem0](Vincio-vs-Mem0)**
 - **[Vincio vs NeMo Guardrails](Vincio-vs-NeMo-Guardrails)**
@@ -119,7 +119,7 @@ pip install "vincio[all]"   # every optional integration
 ## Beyond the docs
 - [Changelog](https://github.com/Ohswedd/vincio/blob/main/CHANGELOG.md) — what changed in each release
 - [Roadmap](https://github.com/Ohswedd/vincio/blob/main/ROADMAP.md) — shipped and planned
-- [Examples](https://github.com/Ohswedd/vincio/tree/main/examples) — 26 runnable, offline examples
+- [Examples](https://github.com/Ohswedd/vincio/tree/main/examples) — 16 runnable, offline examples
 - [Discussions](https://github.com/Ohswedd/vincio/discussions) — questions, ideas, and show-and-tell
 - [Security policy](https://github.com/Ohswedd/vincio/blob/main/SECURITY.md)
 

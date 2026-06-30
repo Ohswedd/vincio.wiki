@@ -1,8 +1,8 @@
 > **Real-time and streaming analytics** &nbsp;·&nbsp; _Synced from [`docs/concepts/realtime-streaming-analytics.md`](https://github.com/Ohswedd/vincio/blob/main/docs/concepts/realtime-streaming-analytics.md). Edit the source in the repo — changes here are overwritten on the next sync._
 
 The data plane's batch primitives — [profiling](Dataset-Profiling), governed
-[text-to-query](Governed-Text-To-Query), the
-[governed metric](Semantic-Layer-And-Governed-Metrics), and the
+[text-to-query](Governed-Text-to-Query), the
+[governed metric](Semantic-Layer-and-Governed-Metrics), and the
 [data-quality rails](Dataset-Profiling) — all assume a *bounded*
 [`Dataset`](Tabular-Evidence). A live event feed has no end. This rung
 re-expresses those primitives over an **unbounded event stream**, computed one
@@ -11,7 +11,7 @@ every per-window answer citing the exact events it rests on and re-deriving
 offline against the captured window.
 
 Everything here is deterministic, dependency-free, and offline. It rides the
-[streaming primitives](Streaming-And-Out-Of-Core) the out-of-core rung already
+[streaming primitives](Streaming-and-Out-of-Core) the out-of-core rung already
 shipped (`RowStream` / `stream_aggregate`) and the governed, read-only-verified
 query plane — never a hosted stream processor.
 
@@ -19,7 +19,7 @@ query plane — never a hosted stream processor.
 
 A [`StreamWindow`](https://github.com/Ohswedd/vincio/blob/main/vincio/data/streaming_analytics.py) carries the streaming
 analogues of the batch primitives. Build one with `tumbling`, `sliding`, or
-`session`, then drive an unbounded [`RowStream`](Streaming-And-Out-Of-Core)
+`session`, then drive an unbounded [`RowStream`](Streaming-and-Out-of-Core)
 through one of the operators — `profile`, `query`, `query_metric`, `screen`, or a
 bounded-memory `aggregate`. Each returns a lazy iterator that emits one result per
 **closed window**, holding only the open windows resident.
@@ -60,7 +60,7 @@ Each closed window is captured into a bounded
 **offsets**, the window bounds, and a content hash binding them. A windowed answer
 cites the exact source **events** it rests on through an
 [`EventCitation`](https://github.com/Ohswedd/vincio/blob/main/vincio/data/streaming_analytics.py) — `stream@<offset>!<column>`,
-the streaming analogue of a [cell citation](Governed-Text-To-Query)'s
+the streaming analogue of a [cell citation](Governed-Text-to-Query)'s
 `table#r<row>!<column>`.
 
 `verify()` re-executes the operation against the captured window and confirms the
@@ -125,9 +125,9 @@ in-window, and a tampered captured event is caught).
 
 ## See also
 
-- [Streaming and out-of-core bulk processing](Streaming-And-Out-Of-Core) — the `RowStream` / `stream_aggregate` primitives this rung rides.
-- [Governed text-to-query and cell-level provenance](Governed-Text-To-Query) — the read-only-verified query plane each window runs through.
-- [Semantic layer and governed metrics](Semantic-Layer-And-Governed-Metrics) — the governed metric a window computes.
+- [Streaming and out-of-core bulk processing](Streaming-and-Out-of-Core) — the `RowStream` / `stream_aggregate` primitives this rung rides.
+- [Governed text-to-query and cell-level provenance](Governed-Text-to-Query) — the read-only-verified query plane each window runs through.
+- [Semantic layer and governed metrics](Semantic-Layer-and-Governed-Metrics) — the governed metric a window computes.
 - [Dataset profiling, sampling, and quality rails](Dataset-Profiling) — the bounded-pass profile and the rails applied per window.
 
 <!-- BEGIN GENERATED: related (vincio._docmap) -->
@@ -135,11 +135,11 @@ in-window, and a tampered captured event is caught).
 ## Related
 
 - [Guide: Analyze data](Analyze-Data)
-- [Example: 23_realtime_streaming_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/23_realtime_streaming_analytics.py)
+- [Example: 13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py)
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

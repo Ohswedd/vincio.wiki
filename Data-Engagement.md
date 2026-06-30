@@ -2,11 +2,11 @@
 
 Seven rungs built the data & analytics plane — [tabular evidence](Tabular-Evidence),
 [profiling and quality rails](Dataset-Profiling),
-[governed text-to-query](Governed-Text-To-Query), the
+[governed text-to-query](Governed-Text-to-Query), the
 [data-analysis agent](Data-Analysis-Agent),
-[charts and cited artifacts](Charts-And-Cited-Artifacts),
-[streaming](Streaming-And-Out-Of-Core), and the
-[semantic layer](Semantic-Layer-And-Governed-Metrics) — each grounded, cited,
+[charts and cited artifacts](Charts-and-Cited-Artifacts),
+[streaming](Streaming-and-Out-of-Core), and the
+[semantic layer](Semantic-Layer-and-Governed-Metrics) — each grounded, cited,
 and offline-verifiable on its own. What was missing is not an eighth primitive but
 the **whole**: nothing yet presented the plane as one coherent system, threaded a
 real analysis from a raw table to a cited deliverable behind one governed call-path,
@@ -141,20 +141,20 @@ See the fully-offline [`06_notebook_native_analysis.ipynb`](https://github.com/O
 
 ## See also
 
-- [The semantic layer and governed metrics](Semantic-Layer-And-Governed-Metrics) — the governed metric the engagement threads.
-- [Charts and cited analytical artifacts](Charts-And-Cited-Artifacts) — the data-bound figures the `cite` stage embeds.
-- [Governed text-to-query and cell-level provenance](Governed-Text-To-Query) — the cell-level lineage every finding inherits.
+- [The semantic layer and governed metrics](Semantic-Layer-and-Governed-Metrics) — the governed metric the engagement threads.
+- [Charts and cited analytical artifacts](Charts-and-Cited-Artifacts) — the data-bound figures the `cite` stage embeds.
+- [Governed text-to-query and cell-level provenance](Governed-Text-to-Query) — the cell-level lineage every finding inherits.
 
 <!-- BEGIN GENERATED: related (vincio._docmap) -->
 
 ## Related
 
 - [Guide: Analyze data](Analyze-Data)
-- [Example: 20_data_engagement.py](https://github.com/Ohswedd/vincio/blob/main/examples/20_data_engagement.py)
+- [Example: 13_data_and_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_data_and_analytics.py)
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

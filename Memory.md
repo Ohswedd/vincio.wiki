@@ -25,7 +25,7 @@ app.remember("User prefers concise technical answers", user_id="u1")
 app.recall("how should answers be written", user_id="u1")
 
 memory = app.memory
-user = memory.for_user("u1")        # also: for_agent, for_session, for_tenant
+user = memory.for_user("u1")        # also: for_agent, for_session, for_team
 user.remember("User works in the compliance department")
 user.recall("which department", top_k=3)
 user.export()                       # GDPR-style, audited
@@ -116,13 +116,13 @@ cases; VincioBench runs it as the `memory` family and
 
 ## Related
 
-- [Guide: Build a chat product: the Assistant](Assistant)
+- [Guide: Build a chat product: the Assistant](Build-an-Assistant)
 - [Guide: close the loop](Close-the-Loop)
 - [Example: 03_memory.py](https://github.com/Ohswedd/vincio/blob/main/examples/03_memory.py)
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

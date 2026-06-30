@@ -128,7 +128,7 @@ _Migrating from another library:_
 - [Coming from LlamaIndex to Vincio](Migrate-from-LlamaIndex)
 - [Coming from Mem0 to Vincio](Migrate-from-Mem0)
 - [Reference: capability map](Capability-Map)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->

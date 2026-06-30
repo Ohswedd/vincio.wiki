@@ -969,7 +969,7 @@ how an obligation is paid is yours.
 - [Example: 12_cross_org_economy.py](https://github.com/Ohswedd/vincio/blob/main/examples/12_cross_org_economy.py)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#governance)
-- [Documentation index](Readme)
+- [Documentation index](Documentation-Index)
 - [Learning path](Learning-Path)
 
 <!-- END GENERATED: related -->
