@@ -158,13 +158,38 @@ audited call-path and seals it into a hash-chained, signed `DataNarrative` that
 verifies offline and is **data-bound** — the analytics analogue of the cross-org
 engagement. See [The data engagement](Data-Engagement).
 
+## Analyze across organizations without a shared warehouse
+
+```python
+from vincio import FederatedQuery
+
+query = FederatedQuery.of("total_revenue", table="sales", by=["region"], min_members=2)
+fed = app.federated_data_engagement(query=query)
+fed.add_member("acme", acme_app, region="us-east-1")     # each org keeps its own data
+fed.add_member("globex", globex_app, region="eu-west-1")
+findings = fed.run()                                     # negotiate → dispatch → reconcile
+fed.finding("total_revenue", region="NA").value          # the exact cross-org total
+fed.verify(app.contract_signer).data_bound               # re-derives from each org's source
+```
+
+`app.federated_data_engagement` runs one governed metric across organizations over
+the cross-org fabric: negotiated as a `Contract`, choreographed as a `Saga` whose
+steps run each org's governed query plane **locally** and return only the
+aggregated, cell-cited `MetricResult` — the raw rows never cross — reconciled into
+one signed `FederatedNarrative` whose every finding re-derives from each org's
+content-hashed source. Residency egress refusal, the consent ledger, and the
+differential-privacy budget apply at the boundary exactly as for a local query.
+See [Cross-org / federated analytics](Federated-Data-Engagement).
+
 ## Run it
 
 Examples [13](https://github.com/Ohswedd/vincio/blob/main/examples/13_tabular_evidence.py) through
 [20](https://github.com/Ohswedd/vincio/blob/main/examples/20_data_engagement.py) are heavily-commented, fully-offline
 programs for each step above, ending with the engagement capstone;
 [23](https://github.com/Ohswedd/vincio/blob/main/examples/23_realtime_streaming_analytics.py) walks the windowed
-real-time plane over a replayed event log.
+real-time plane over a replayed event log, and
+[24](https://github.com/Ohswedd/vincio/blob/main/examples/24_federated_analytics.py) runs a governed metric across two
+organizations.
 
 <!-- BEGIN GENERATED: related (vincio._docmap) -->
 
@@ -179,6 +204,7 @@ real-time plane over a replayed event log.
 - [Concept: Semantic layer & governed metrics](Semantic-Layer-And-Governed-Metrics)
 - [Concept: Real-time & streaming analytics](Realtime-Streaming-Analytics)
 - [Concept: Data engagement (the analytics capstone)](Data-Engagement)
+- [Concept: Cross-org / federated analytics](Federated-Data-Engagement)
 - [Guide: Generate documents & media (`vincio.generation`)](Generate-Documents)
 - [Guide: Performance & streaming](Performance-and-Streaming)
 - [Example: 13_tabular_evidence.py](https://github.com/Ohswedd/vincio/blob/main/examples/13_tabular_evidence.py)
@@ -190,6 +216,7 @@ real-time plane over a replayed event log.
 - [Example: 19_semantic_layer_governed_metrics.py](https://github.com/Ohswedd/vincio/blob/main/examples/19_semantic_layer_governed_metrics.py)
 - [Example: 23_realtime_streaming_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/23_realtime_streaming_analytics.py)
 - [Example: 20_data_engagement.py](https://github.com/Ohswedd/vincio/blob/main/examples/20_data_engagement.py)
+- [Example: 24_federated_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/24_federated_analytics.py)
 - [Concept: Context packets & long-horizon governance](Context-Packets)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)

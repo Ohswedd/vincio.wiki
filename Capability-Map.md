@@ -8,7 +8,7 @@ do* and *where each capability is documented*, grouped by the six capability
 facades (`app.runs` / `app.knowledge` / `app.governance` / `app.optimization`
 / `app.serving` / `app.training`).
 
-It covers **204** public `ContextApp` methods. It is gated for coverage:
+It covers **205** public `ContextApp` methods. It is gated for coverage:
 every public `app.*` verb appears here, every link resolves, and every concept
 reaches a guide, an example, and a reference anchor. For the exhaustive
 docstring-driven symbol index see [api-generated.md](API-Generated); for the
@@ -290,6 +290,16 @@ Concept: [Data engagement (the analytics capstone)](Data-Engagement) · Guides: 
 | Method | What it does |
 |---|---|
 | `app.data_engagement` | Thread the whole data & analytics plane behind one governed call-path. |
+
+### Cross-org / federated analytics
+
+A governed metric run across organizations over the cross-org fabric: only the aggregated, cell-cited MetricResult crosses (never the raw rows), reconciled into a signed, data-bound FederatedNarrative that verifies offline.
+
+Concept: [Cross-org / federated analytics](Federated-Data-Engagement) · Guides: [Analyze data](Analyze-Data) · Examples: [24_federated_analytics.py](https://github.com/Ohswedd/vincio/blob/main/examples/24_federated_analytics.py) · Reference: [Knowledge](API-Reference#knowledge)
+
+| Method | What it does |
+|---|---|
+| `app.federated_data_engagement` | Run a governed analytics query **across organizations** without pooling the raw rows — the cross-org / federated twin of :meth:`data_engagement`. |
 
 ## Governance
 

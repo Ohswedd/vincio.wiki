@@ -30,6 +30,7 @@ pip install "vincio[all]"   # every optional integration
 - **[Data Engagement](Data-Engagement)**
 - **[Dataset Profiling](Dataset-Profiling)**
 - **[Ergonomic Surface](Ergonomic-Surface)**
+- **[Federated Data Engagement](Federated-Data-Engagement)**
 - **[Governed Text To Query](Governed-Text-To-Query)**
 - **[Realtime Streaming Analytics](Realtime-Streaming-Analytics)**
 - **[Semantic Layer And Governed Metrics](Semantic-Layer-And-Governed-Metrics)**
