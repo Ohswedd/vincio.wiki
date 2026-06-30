@@ -31,6 +31,7 @@ pip install "vincio[all]"   # every optional integration
 - **[Dataset Profiling](Dataset-Profiling)**
 - **[Ergonomic Surface](Ergonomic-Surface)**
 - **[Governed Text To Query](Governed-Text-To-Query)**
+- **[Realtime Streaming Analytics](Realtime-Streaming-Analytics)**
 - **[Semantic Layer And Governed Metrics](Semantic-Layer-And-Governed-Metrics)**
 - **[Streaming And Out Of Core](Streaming-And-Out-Of-Core)**
 - **[Tabular Evidence](Tabular-Evidence)**
