@@ -385,9 +385,9 @@ Guides: [Formal verification of governance invariants](Governance-Verification) 
 
 ### Verified reasoning & shielding
 
-Proof-carrying answers checked by deterministic kernels, runtime behaviour shielding, and proof-carrying synthesized programs.
+Proof-carrying answers checked by deterministic kernels (including the statistical trend / correlation / interval / forecast kernels that certify an analytical claim and refute correlation stated as causation), runtime behaviour shielding, and proof-carrying synthesized programs.
 
-Guides: [Verified reasoning & neuro-symbolic certificates](Verified-Reasoning) · Examples: [09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py) · Reference: [Governance](API-Reference#governance)
+Guides: [Verified reasoning & neuro-symbolic certificates](Verified-Reasoning) · Examples: [09_security_governance.py](https://github.com/Ohswedd/vincio/blob/main/examples/09_security_governance.py), [25_statistical_certificates.py](https://github.com/Ohswedd/vincio/blob/main/examples/25_statistical_certificates.py) · Reference: [Governance](API-Reference#governance)
 
 | Method | What it does |
 |---|---|
