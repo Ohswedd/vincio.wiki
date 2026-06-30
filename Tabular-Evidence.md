@@ -132,11 +132,12 @@ preserved exactly.
 
 This is the encoding and evidence foundation. Profiling, representative sampling,
 fit-in-window, and data-quality rails build directly on it — see
-[Dataset profiling, sampling, and quality rails](Dataset-Profiling).
-Text-to-query, the data-analysis agent, charts, and cell-level provenance are
-later rungs of the data plane (see the [roadmap](https://github.com/Ohswedd/vincio/blob/main/ROADMAP.md)). Nothing here
-calls a database or a network: `vincio.data` is deterministic, dependency-free,
-and offline.
+[Dataset profiling, sampling, and quality rails](Dataset-Profiling) — and
+[governed text-to-query](Governed-Text-to-Query), the
+[data-analysis agent](Data-Analysis-Agent), and
+[charts](Charts-and-Cited-Artifacts) build the rest of the data plane on top.
+Nothing here calls a database or a network: `vincio.data` is deterministic,
+dependency-free, and offline.
 
 <!-- BEGIN GENERATED: related (vincio._docmap) -->
 

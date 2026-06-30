@@ -106,7 +106,7 @@ duality the MCP and A2A clients already use.
   infrastructure, never a hosted control plane.
 
 See the [API reference](API-Reference) (`vincio.registry`) and the runnable
-[`37_benchmarks_and_agent_fabric.py`](https://github.com/Ohswedd/vincio/blob/main/examples/07_evaluation_observability.py) example.
+[`10_interop_and_protocols.py`](https://github.com/Ohswedd/vincio/blob/main/examples/10_interop_and_protocols.py) example.
 
 <!-- BEGIN GENERATED: related (vincio._docmap) -->
 
