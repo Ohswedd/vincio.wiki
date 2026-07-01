@@ -28,6 +28,7 @@
 - [Real-Time Streaming Analytics](Real-Time-Streaming-Analytics)
 - [Data Engagement](Data-Engagement)
 - [Federated Data Engagement](Federated-Data-Engagement)
+- [Open Evaluation Plane](Open-Evaluation-Plane)
 
 **Guides**
 
@@ -74,6 +75,7 @@
 - [Migrate from LlamaIndex](Migrate-from-LlamaIndex)
 - [Migrate from Ragas](Migrate-from-Ragas)
 - [Migrate from Mem0](Migrate-from-Mem0)
+- [Run Benchmark Suite](Run-Benchmark-Suite)
 
 **Reference**
 
