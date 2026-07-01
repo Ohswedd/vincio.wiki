@@ -103,6 +103,9 @@ between your input and the model's validated output.
 - **[Evaluation](Evaluation)**: datasets, metrics, judges, the runner and
   gates, online and drift evaluation, and the rule that every metric is also a
   guardrail and an optimizer term.
+- **[The open evaluation plane](Open-Evaluation-Plane)**: one
+  pluggable harness for the standard public model benchmarks, grouped by niche,
+  with an enforced provenance tier (Static / Recorded / Live) on every number.
 - **[Observability](Observability)**: one trace, one cost, and one
   hash-chained audit entry per run, with OpenTelemetry export and an offline
   viewer.
@@ -154,6 +157,11 @@ building.
   assertions.
 - **[Agentic evaluation and continuous quality](Agentic-Evaluation)**: score
   trajectories and tool use, run online evaluation, and watch for drift.
+- **[Run a benchmark suite](Run-Benchmark-Suite)**: the three-track
+  benchmark platform (`vincio bench model | uplift | feature`) — a model on the
+  public benchmarks, the uplift Vincio adds, and a feature vs a competitor library;
+  offline or Live, tier-honest — with the
+  [benchmark provenance map](https://github.com/Ohswedd/vincio/blob/main/benchmarks/PROVENANCE.md).
 - **[Close the loop](Close-the-Loop)**: one continuous improvement loop
   from production traces to a gated, promoted configuration.
 
