@@ -141,6 +141,7 @@ See the fully-offline [`06_notebook_native_analysis.ipynb`](https://github.com/O
 
 ## See also
 
+- [Cross-org federated analytics](Federated-Data-Engagement) — the cross-organization extension of this capstone: one governed metric across orgs, with only aggregated, cited results crossing the trust boundary.
 - [The semantic layer and governed metrics](Semantic-Layer-and-Governed-Metrics) — the governed metric the engagement threads.
 - [Charts and cited analytical artifacts](Charts-and-Cited-Artifacts) — the data-bound figures the `cite` stage embeds.
 - [Governed text-to-query and cell-level provenance](Governed-Text-to-Query) — the cell-level lineage every finding inherits.

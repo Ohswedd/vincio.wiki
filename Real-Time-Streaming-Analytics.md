@@ -129,6 +129,7 @@ in-window, and a tampered captured event is caught).
 - [Governed text-to-query and cell-level provenance](Governed-Text-to-Query) — the read-only-verified query plane each window runs through.
 - [Semantic layer and governed metrics](Semantic-Layer-and-Governed-Metrics) — the governed metric a window computes.
 - [Dataset profiling, sampling, and quality rails](Dataset-Profiling) — the bounded-pass profile and the rails applied per window.
+- [Cross-org federated analytics](Federated-Data-Engagement) — the same governed-metric primitives run across organizations, only aggregated results crossing the trust boundary.
 
 <!-- BEGIN GENERATED: related (vincio._docmap) -->
 

@@ -40,6 +40,7 @@ Add tools, typed output, guardrails, and the structured-data plane.
 Turn quality into numbers, gate CI on them, and close the optimization loop.
 
 - [Evaluation](Evaluation) → [run evals](Run-Evals) → [test with pytest](Test-LLM-Apps).
+- [The open evaluation plane](Open-Evaluation-Plane) → [run the three-track benchmark platform](Run-Benchmark-Suite) ([example](https://github.com/Ohswedd/vincio/blob/main/examples/16_open_evaluation_plane.py)).
 - [Agentic evaluation & continuous quality](Agentic-Evaluation).
 - [Close the loop](Close-the-Loop) and [optimize context](Optimize-Context).
 - [Cost, reliability & scale](Cost-and-Reliability) and [performance](Performance-and-Streaming).
