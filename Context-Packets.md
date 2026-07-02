@@ -97,7 +97,7 @@ reference, the text lives once on the IR, and
 - [Guide: optimize prompts, context, and routing](Optimize-Context)
 - [Guide: Performance & streaming](Performance-and-Streaming)
 - [Example: 11_advanced_context.py](https://github.com/Ohswedd/vincio/blob/main/examples/11_advanced_context.py)
-- [Concept: Retrieval (RAG)](Retrieval)
+- [Concept: Packet compile receipt](Compile-Receipt)
 - [Reference: capability map](Capability-Map)
 - [Reference: API](API-Reference#knowledge)
 - [Documentation index](Documentation-Index)
