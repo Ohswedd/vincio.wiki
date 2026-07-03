@@ -102,6 +102,10 @@ between your input and the model's validated output.
 - **[Retrieval](Retrieval)**: BM25, dense, sparse, late-interaction,
   and graph indexes behind one interface, hybrid fusion, query understanding,
   reranking, and GraphRAG.
+- **[Context anchors](Context-Anchors)**: keep a PRD / spec / brand
+  frame present across a whole multi-call task via a compact, constraint-first,
+  cached brief pinned into every call — cheaper than stuffing, more reliable than
+  pure per-query RAG.
 - **[Memory](Memory)**: the layered, scoped, scored, decaying memory
   engine, with provenance, consent, and history-preserving correction.
 - **[Agents and workflows](Agents-and-Workflows)**: bounded DAG agents, crews,
