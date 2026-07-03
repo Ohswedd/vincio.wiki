@@ -30,6 +30,7 @@
 - [Federated Data Engagement](Federated-Data-Engagement)
 - [Compile Receipt](Compile-Receipt)
 - [Open Evaluation Plane](Open-Evaluation-Plane)
+- [Web Browsing](Web-Browsing)
 
 **Guides**
 
@@ -78,6 +79,7 @@
 - [Migrate from Mem0](Migrate-from-Mem0)
 - [Compile Receipt](Guides-Compile-Receipt)
 - [Run Benchmark Suite](Run-Benchmark-Suite)
+- [Web Search](Web-Search)
 
 **Reference**
 
