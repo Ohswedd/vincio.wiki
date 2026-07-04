@@ -30,6 +30,7 @@
 - [Federated Data Engagement](Federated-Data-Engagement)
 - [Compile Receipt](Compile-Receipt)
 - [Context Anchors](Context-Anchors)
+- [Lager](Lager)
 - [Open Evaluation Plane](Open-Evaluation-Plane)
 - [Web Browsing](Web-Browsing)
 
