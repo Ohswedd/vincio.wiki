@@ -1,7 +1,8 @@
 > **Vincio vs CrewAI** &nbsp;·&nbsp; _Synced from [`docs/comparisons/crewai.md`](https://github.com/Ohswedd/vincio/blob/main/docs/comparisons/crewai.md). Edit the source in the repo — changes here are overwritten on the next sync._
 
 CrewAI popularized role-based multi-agent teams: agents with roles, goals,
-and backstories collaborate on tasks sequentially or under a manager.
+and backstories collaborate on tasks sequentially or under a manager, with
+Flows for more deterministic, event-driven orchestration.
 
 **Where Vincio differs**
 
