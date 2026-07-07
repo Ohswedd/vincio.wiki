@@ -40,6 +40,7 @@ pip install "vincio[all]"   # every optional integration
 - **[Context Anchors](Context-Anchors)**
 - **[Lager](Lager)**
 - **[Open Evaluation Plane](Open-Evaluation-Plane)**
+- **[Universal Reasoning](Universal-Reasoning)**
 - **[Web Browsing](Web-Browsing)**
 
 ## Guides
