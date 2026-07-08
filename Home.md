@@ -36,6 +36,7 @@ pip install "vincio[all]"   # every optional integration
 - **[Real-Time Streaming Analytics](Real-Time-Streaming-Analytics)**
 - **[Data Engagement](Data-Engagement)**
 - **[Federated Data Engagement](Federated-Data-Engagement)**
+- **[Big Brain](Big-Brain)**
 - **[Compile Receipt](Compile-Receipt)**
 - **[Context Anchors](Context-Anchors)**
 - **[Lager](Lager)**
